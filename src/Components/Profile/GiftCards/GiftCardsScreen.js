@@ -154,7 +154,7 @@ const GiftCardsScreen = () => {
                                 <View style={styles.cardInner}>
                                     <View style={styles.selectBizRow}>
                                         <LinearGradient
-                                            colors={['#E8F5E9', '#C8E6C9']}
+                                            colors={['#F7F5EF', '#E6DEC8']}
                                             style={styles.sectionIconBox}
                                         >
                                             <MaterialIcons name="storefront" size={18} color={theme.colors.success} />
@@ -203,7 +203,7 @@ const GiftCardsScreen = () => {
 
                         <View style={styles.sectionHeaderRow}>
                             <LinearGradient
-                                colors={['#E8F5E9', '#C8E6C9']}
+                                colors={['#F7F5EF', '#E6DEC8']}
                                 style={styles.sectionIconBox}
                             >
                                 <MaterialIcons name="card-giftcard" size={18} color={theme.colors.success} />
@@ -252,7 +252,7 @@ const GiftCardsScreen = () => {
                                             <View style={styles.issuedCardHeader}>
                                                 <View style={styles.issuedCardHeaderLeft}>
                                                     <LinearGradient
-                                                        colors={['#E8F5E9', '#C8E6C9']}
+                                                        colors={['#F7F5EF', '#E6DEC8']}
                                                         style={styles.issuedCardIconBox}
                                                     >
                                                         <MaterialIcons name="card-giftcard" size={18} color={theme.colors.success} />
@@ -547,9 +547,9 @@ const styles = StyleSheet.create({
         width: 30,
         height: 30,
         borderRadius: 8,
-        backgroundColor: '#ECFDF5',
+        backgroundColor: '#F7F5EF',
         borderWidth: 1,
-        borderColor: '#A7F3D0',
+        borderColor: '#DFC48C',
         justifyContent: 'center',
         alignItems: 'center',
     },

@@ -43,7 +43,7 @@ const getDefaultTableLayout = (tbl, idx) => {
 };
 
 const STATE_PALETTE = {
-    available: { bg: '#ECFDF5', border: '#10B981', text: '#065F46' },
+    available: { bg: '#F7F5EF', border: '#102A43', text: '#0B1E30' },
     reserved: { bg: '#FEF2F2', border: '#EF4444', text: '#991B1B' },
     occupied_now: { bg: '#FFFBEB', border: '#F59E0B', text: '#92400E' },
     under_capacity: { bg: '#F1F5F9', border: '#94A3B8', text: '#64748B' },
@@ -288,7 +288,7 @@ const FloorPlanPickerRN = ({
             {/* Selected Table Chip */}
             {selectedTable && (
                 <View style={styles.selectedBanner}>
-                    <MaterialIcons name="check-circle" size={18} color="#065F46" />
+                    <MaterialIcons name="check-circle" size={18} color="#0B1E30" />
                     <Text style={styles.selectedBannerText}>
                         {getTranslation('selected')}: {selectedTable.tableno} ({selectedTable.areaname} ·{' '}
                         {selectedTable.capacity} {getTranslation('seats')})
@@ -334,7 +334,7 @@ const FloorPlanPickerRN = ({
             {/* Legend */}
             <View style={styles.legendRow}>
                 <View style={styles.legendItem}>
-                    <View style={[styles.legendDot, { backgroundColor: '#ECFDF5', borderColor: '#10B981' }]} />
+                    <View style={[styles.legendDot, { backgroundColor: '#F7F5EF', borderColor: '#102A43' }]} />
                     <Text style={styles.legendText}>{getTranslation('available')}</Text>
                 </View>
                 <View style={styles.legendItem}>
@@ -496,15 +496,15 @@ const styles = StyleSheet.create({
         gap: 6,
         padding: 10,
         borderRadius: 10,
-        backgroundColor: '#ECFDF5',
+        backgroundColor: '#F7F5EF',
         borderWidth: 1,
-        borderColor: '#A7F3D0',
+        borderColor: '#DFC48C',
     },
     selectedBannerText: {
         flex: 1,
         fontSize: 13,
         fontWeight: '600',
-        color: '#065F46',
+        color: '#0B1E30',
     },
     infoBanner: {
         gap: 8,

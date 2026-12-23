@@ -357,7 +357,7 @@ const styles = StyleSheet.create({
         padding: 14,
         borderRadius: 10,
         borderWidth: 1,
-        borderColor: '#DCFCE7',
+        borderColor: '#EEF3F8',
         marginBottom: 12,
     },
     phoneInfoText: {

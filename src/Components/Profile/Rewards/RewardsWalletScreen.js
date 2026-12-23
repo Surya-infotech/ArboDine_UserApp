@@ -117,7 +117,7 @@ const RewardsWalletScreen = () => {
                     }
                 >
                     <LinearGradient
-                        colors={['#064e3b', '#028802', '#16a34a']}
+                        colors={['#071522', '#102A43', '#102A43']}
                         locations={[0, 0.65, 1]}
                         start={{ x: 0, y: 0 }}
                         end={{ x: 1, y: 1 }}
@@ -151,7 +151,7 @@ const RewardsWalletScreen = () => {
                                     {getTranslation('loyaltylifetimeearned')}
                                 </Text>
                                 <View style={styles.heroStatValRow}>
-                                    <MaterialIcons name="trending-up" size={16} color="#86EFAC" />
+                                    <MaterialIcons name="trending-up" size={16} color="#DFC48C" />
                                     <Text style={styles.heroStatValue}>
                                         {totalEarnedAllBrands} {getTranslation('loyaltypointsabbr')}
                                     </Text>
@@ -228,7 +228,7 @@ const RewardsWalletScreen = () => {
                                                 colors={['#10B98120', '#10B98110']}
                                                 style={styles.statIconGradient}
                                             >
-                                                <MaterialIcons name="trending-up" size={18} color="#10B981" />
+                                                <MaterialIcons name="trending-up" size={18} color="#102A43" />
                                             </LinearGradient>
                                             <View style={styles.statTextCol}>
                                                 <Text style={styles.statLabel} numberOfLines={1}>
@@ -284,7 +284,7 @@ const styles = StyleSheet.create({
         borderRadius: theme.borderRadius.xl,
         padding: theme.spacing.lg,
         marginBottom: theme.spacing.lg,
-        shadowColor: '#028802',
+        shadowColor: '#102A43',
         shadowOffset: { width: 0, height: 6 },
         shadowOpacity: 0.2,
         shadowRadius: 10,

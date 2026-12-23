@@ -462,7 +462,7 @@ const TableReservationDetails = () => {
                                 colors={['#10B98120', '#10B98110']}
                                 style={styles.detailIconContainer}
                             >
-                                <MaterialIcons name="access-time" size={20} color="#10B981" />
+                                <MaterialIcons name="access-time" size={20} color="#102A43" />
                             </LinearGradient>
                             <View style={styles.detailContent}>
                                 <Text style={styles.detailValue}>{reservation.reservationtimeFormatted || reservation.reservationtime}</Text>
@@ -775,7 +775,7 @@ const TableReservationDetails = () => {
                             <MaterialIcons name="close" size={20} color="#0F172A" />
                         </TouchableOpacity>
                         <View style={styles.webViewTitleWrap}>
-                            <MaterialIcons name="lock" size={16} color="#028802" />
+                            <MaterialIcons name="lock" size={16} color="#102A43" />
                             <Text style={styles.webViewTitle} numberOfLines={1}>{getTranslation('completedepositpayment')}</Text>
                         </View>
                         <View style={styles.webViewHeaderSpacer} />
@@ -1368,7 +1368,7 @@ const styles = StyleSheet.create({
     depositPayButtonMain: {
         borderRadius: theme.borderRadius.lg,
         overflow: 'hidden',
-        shadowColor: '#059669',
+        shadowColor: '#1D4268',
         shadowOffset: { width: 0, height: 4 },
         shadowOpacity: 0.25,
         shadowRadius: 8,
@@ -1437,7 +1437,7 @@ const styles = StyleSheet.create({
     depositSummaryAmt: {
         fontSize: 16,
         fontWeight: '700',
-        color: '#059669',
+        color: '#1D4268',
     },
     depositPolicyText: {
         fontSize: 12,
@@ -1523,7 +1523,7 @@ const styles = StyleSheet.create({
     },
     depositConfirmBtn: {
         flex: 1.4,
-        backgroundColor: '#059669',
+        backgroundColor: '#1D4268',
         borderRadius: 12,
         paddingVertical: 13,
         paddingHorizontal: 10,
@@ -1586,7 +1586,7 @@ const styles = StyleSheet.create({
         fontWeight: '700',
     },
     depositStatusPaid: {
-        color: '#059669',
+        color: '#1D4268',
     },
     depositStatusPending: {
         color: '#C2410C',

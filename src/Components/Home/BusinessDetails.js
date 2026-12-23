@@ -251,7 +251,7 @@ const BusinessDetails = () => {
                                         colors={['#10B98120', '#10B98110']}
                                         style={styles.branchDetailIconBox}
                                     >
-                                        <Icon name="phone" size={15} color="#10B981" />
+                                        <Icon name="phone" size={15} color="#102A43" />
                                     </LinearGradient>
                                     <Text style={styles.infoText} numberOfLines={1}>{branch.phone}</Text>
                                 </View>

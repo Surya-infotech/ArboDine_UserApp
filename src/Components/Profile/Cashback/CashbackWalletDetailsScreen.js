@@ -25,13 +25,13 @@ import { showToast } from '../../Custom/Toast';
 const getLedgerTypeTone = (type, isCredit) => {
     const key = String(type || '').toLowerCase().trim();
     if (key === 'cashback_earn' || key === 'refund_credit' || key === 'order_refund' || key === 'deposit_refund') {
-        return { bg: '#DCFCE7', border: '#86EFAC', text: '#15803D' };
+        return { bg: '#EEF3F8', border: '#DFC48C', text: '#0B1E30' };
     }
     if (key === 'redeem') return { bg: '#FEF3C7', border: '#FCD34D', text: '#B45309' };
     if (key === 'release') return { bg: '#DBEAFE', border: '#93C5FD', text: '#1D4ED8' };
     if (key === 'clawback' || key === 'expire') return { bg: '#FEE2E2', border: '#FECACA', text: '#B91C1C' };
     return isCredit
-        ? { bg: '#DCFCE7', border: '#86EFAC', text: '#15803D' }
+        ? { bg: '#EEF3F8', border: '#DFC48C', text: '#0B1E30' }
         : { bg: '#FEE2E2', border: '#FECACA', text: '#B91C1C' };
 };
 
@@ -428,7 +428,7 @@ const styles = StyleSheet.create({
         fontWeight: theme.fontWeights.extrabold,
     },
     ledgerAmountCredit: {
-        color: '#15803D',
+        color: '#0B1E30',
     },
     ledgerAmountDebit: {
         color: '#DC2626',

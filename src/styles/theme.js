@@ -1,30 +1,30 @@
 const theme = {
     colors: {
         // Primary Brand Colors
-        primary: '#8AB17D',
-        primaryLight: '#A5C794',
-        primaryDark: '#6F9A61',
+        primary: '#102A43',
+        primaryLight: '#1D4268',
+        primaryDark: '#0B1E30',
         
         // Secondary Colors
-        secondary: '#F5F5DC',
+        secondary: '#C6A15B',
         
         // Background Colors
         backgroundLight: '#FFFFFF',
-        backgroundDark: '#F0E8D0',
+        backgroundDark: '#F7F5EF',
         backgroundGray: '#F5F5F5',
         
         // Text Colors
         text: '#FFFFFF',
         textPrimary: '#333333',
-        textSecondary: '#3D5A3C',
+        textSecondary: '#102A43',
         textTertiary: '#666666',
         textLight: '#999999',
         textMuted: '#AAAAAA',
         textDark: '#1A1A1A',
         
         // Accent Colors
-        accent: '#28a745',
-        accentDark: '#218838',
+        accent: '#C6A15B',
+        accentDark: '#A68240',
         
         // Status Colors
         success: '#28a745',
@@ -45,10 +45,10 @@ const theme = {
         inputBackground: '#F8F8F8',
         
         // Gradient Colors
-        gradientStart: '#28a745',
-        gradientEnd: '#20c997',
-        gradientPrimaryStart: '#8AB17D',
-        gradientPrimaryEnd: '#6F9A61',
+        gradientStart: '#102A43',
+        gradientEnd: '#C6A15B',
+        gradientPrimaryStart: '#102A43',
+        gradientPrimaryEnd: '#0B1E30',
     },
     
     fontSizes: {

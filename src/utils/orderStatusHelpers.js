@@ -78,7 +78,7 @@ export const getOrderTypeBackgroundColor = (orderType) => {
         case 'Pickup': return '#FF9800';
         case 'Delivery': return '#4CAF50';
         case 'Takeaway': return '#9C27B0';
-        case 'Quick Order': return '#8AB17D';
+        case 'Quick Order': return '#102A43';
         default: return '#4A90E2';
     }
 };

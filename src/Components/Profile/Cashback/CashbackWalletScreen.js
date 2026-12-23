@@ -182,7 +182,7 @@ const CashbackWalletScreen = () => {
 
                         {showSelectBusinessPrompt && renderPromptCard({
                             iconName: 'storefront',
-                            iconColors: ['#E8F5E9', '#C8E6C9'],
+                            iconColors: ['#F7F5EF', '#E6DEC8'],
                             iconColor: theme.colors.success,
                             message: getTranslation('pleaseselectrestaurantfirst'),
                             buttonLabel: getTranslation('selectrestaurant'),

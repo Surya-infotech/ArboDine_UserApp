@@ -108,11 +108,11 @@ const BillSection = ({
                 {showMembershipRow && (
                     <>
                         <View style={styles.chargeRow}>
-                            <Text style={[styles.chargeLabel, { color: '#028802', fontWeight: '700' }]}>
+                            <Text style={[styles.chargeLabel, { color: '#102A43', fontWeight: '700' }]}>
                                 {getTranslation("membership")}
                                 {resolvedMembership?.memberCode ? ` (${resolvedMembership.memberCode})` : ''}
                             </Text>
-                            <Text style={[styles.chargeValue, { color: '#028802', fontWeight: '700' }]}>
+                            <Text style={[styles.chargeValue, { color: '#102A43', fontWeight: '700' }]}>
                                 {`- ${formatPrice(resolvedMembershipDiscount)}`}
                             </Text>
                         </View>
@@ -144,11 +144,11 @@ const BillSection = ({
                     const cpLabel = resolvedCoupon?.couponcode ? ` (${resolvedCoupon.couponcode}${cpPct})` : '';
                     return (
                         <View style={styles.chargeRow}>
-                            <Text style={[styles.chargeLabel, { color: '#059669', fontWeight: '700' }]}>
+                            <Text style={[styles.chargeLabel, { color: '#1D4268', fontWeight: '700' }]}>
                                 {getTranslation("discount")}
                                 {cpLabel}
                             </Text>
-                            <Text style={[styles.chargeValue, { color: '#059669', fontWeight: '700' }]}>
+                            <Text style={[styles.chargeValue, { color: '#1D4268', fontWeight: '700' }]}>
                                 - {formatPrice(resolvedDiscountAmount)}
                             </Text>
                         </View>

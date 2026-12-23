@@ -276,7 +276,7 @@ const RewardRedeemSection = ({
                         <View style={styles.breakdownCard}>
                             <View style={styles.breakdownRow}>
                                 <View style={styles.breakdownLabelRow}>
-                                    <MaterialIcons name="stars" size={14} color="#028802" />
+                                    <MaterialIcons name="stars" size={14} color="#102A43" />
                                     <Text style={styles.breakdownLabel}>{getTranslation('loyaltypointsredeemed')}</Text>
                                 </View>
                                 <Text style={styles.breakdownValue}>
@@ -286,7 +286,7 @@ const RewardRedeemSection = ({
 
                             <View style={styles.breakdownRow}>
                                 <View style={styles.breakdownLabelRow}>
-                                    <MaterialIcons name="local-offer" size={14} color="#028802" />
+                                    <MaterialIcons name="local-offer" size={14} color="#102A43" />
                                     <Text style={styles.breakdownLabel}>{getTranslation('loyaltypointsdiscount')}</Text>
                                 </View>
                                 <Text style={styles.breakdownSaveValue}>
@@ -359,7 +359,7 @@ const RewardRedeemSection = ({
                         <View style={styles.entryHeader}>
                             <View style={styles.entryLeft}>
                                 <LinearGradient
-                                    colors={effectiveBlocked ? ['#F1F5F9', '#E2E8F0'] : ['#E8F5E9', '#C8E6C9']}
+                                    colors={effectiveBlocked ? ['#F1F5F9', '#E2E8F0'] : ['#F7F5EF', '#E6DEC8']}
                                     style={styles.entryIconBox}
                                 >
                                     <MaterialIcons
@@ -422,7 +422,7 @@ const RewardRedeemSection = ({
 
             {estimatedEarnPoints > 0 ? (
                 <View style={styles.earnBanner}>
-                    <MaterialIcons name="stars" size={16} color="#15803D" />
+                    <MaterialIcons name="stars" size={16} color="#0B1E30" />
                     <Text style={styles.earnBannerText}>
                         {getTranslation('loyaltycompleteordertoearn')} +{estimatedEarnPoints} {getTranslation('loyaltypointsabbr')}
                     </Text>
@@ -434,7 +434,7 @@ const RewardRedeemSection = ({
                     <View style={styles.modalSheet}>
                         <View style={styles.modalHead}>
                             <View style={styles.modalHeadLeft}>
-                                <LinearGradient colors={['#E8F5E9', '#C8E6C9']} style={styles.modalIconBox}>
+                                <LinearGradient colors={['#F7F5EF', '#E6DEC8']} style={styles.modalIconBox}>
                                     <MaterialIcons name="stars" size={20} color={theme.colors.success} />
                                 </LinearGradient>
                                 <View style={styles.modalHeadTextWrap}>
@@ -719,7 +719,7 @@ const styles = StyleSheet.create({
     appliedCard: {
         backgroundColor: '#F0FDF4',
         borderWidth: 1,
-        borderColor: '#86EFAC',
+        borderColor: '#DFC48C',
         borderRadius: theme.borderRadius.lg,
         padding: theme.spacing.md,
         gap: 10,
@@ -755,11 +755,11 @@ const styles = StyleSheet.create({
     appliedTitle: {
         fontSize: theme.fontSizes.base,
         fontWeight: theme.fontWeights.extrabold,
-        color: '#166534',
+        color: '#0B1E30',
         flexShrink: 1,
     },
     pointsTagPill: {
-        backgroundColor: '#DCFCE7',
+        backgroundColor: '#EEF3F8',
         paddingHorizontal: 7,
         paddingVertical: 2,
         borderRadius: 6,
@@ -767,11 +767,11 @@ const styles = StyleSheet.create({
     pointsTagText: {
         fontSize: theme.fontSizes.xs,
         fontWeight: theme.fontWeights.bold,
-        color: '#15803D',
+        color: '#0B1E30',
     },
     appliedSub: {
         fontSize: theme.fontSizes.sm,
-        color: '#15803D',
+        color: '#0B1E30',
         fontWeight: theme.fontWeights.semibold,
         marginTop: 2,
     },
@@ -788,7 +788,7 @@ const styles = StyleSheet.create({
     breakdownCard: {
         backgroundColor: '#FFFFFF',
         borderWidth: 1,
-        borderColor: '#DCFCE7',
+        borderColor: '#EEF3F8',
         borderRadius: theme.borderRadius.md,
         paddingHorizontal: 10,
         paddingVertical: 8,
@@ -819,12 +819,12 @@ const styles = StyleSheet.create({
     breakdownSaveValue: {
         fontSize: theme.fontSizes.xs,
         fontWeight: theme.fontWeights.extrabold,
-        color: '#028802',
+        color: '#102A43',
     },
     earnBanner: {
         marginTop: 8,
         backgroundColor: '#F0FDF4',
-        borderColor: '#BBF7D0',
+        borderColor: '#D8E2EC',
         borderWidth: 1,
         borderRadius: theme.borderRadius.md,
         paddingVertical: 8,
@@ -837,7 +837,7 @@ const styles = StyleSheet.create({
         flex: 1,
         fontSize: theme.fontSizes.xs,
         fontWeight: theme.fontWeights.semibold,
-        color: '#15803D',
+        color: '#0B1E30',
     },
     modalBackdrop: {
         flex: 1,
@@ -904,7 +904,7 @@ const styles = StyleSheet.create({
         gap: 6,
         backgroundColor: '#F0FDF4',
         borderWidth: 1,
-        borderColor: '#BBF7D0',
+        borderColor: '#D8E2EC',
         borderRadius: theme.borderRadius.md,
         paddingVertical: 7,
         paddingHorizontal: 10,
@@ -912,7 +912,7 @@ const styles = StyleSheet.create({
     rateBannerText: {
         fontSize: theme.fontSizes.xs,
         fontWeight: theme.fontWeights.bold,
-        color: '#166534',
+        color: '#0B1E30',
     },
     stepperCard: {
         flexDirection: 'row',
@@ -945,7 +945,7 @@ const styles = StyleSheet.create({
     stepSave: {
         fontSize: theme.fontSizes.base,
         fontWeight: theme.fontWeights.bold,
-        color: '#028802',
+        color: '#102A43',
         marginTop: 2,
     },
     presetRow: {
@@ -999,7 +999,7 @@ const styles = StyleSheet.create({
     modalSummaryGreen: {
         fontSize: theme.fontSizes.xs,
         fontWeight: theme.fontWeights.extrabold,
-        color: '#028802',
+        color: '#102A43',
     },
     applyTouch: {
         borderRadius: theme.borderRadius.lg,
@@ -1111,7 +1111,7 @@ const styles = StyleSheet.create({
         gap: 10,
         backgroundColor: '#F0FDF4',
         borderWidth: 1,
-        borderColor: '#86EFAC',
+        borderColor: '#DFC48C',
         borderRadius: 14,
         paddingVertical: 10,
         paddingHorizontal: 12,
@@ -1127,19 +1127,19 @@ const styles = StyleSheet.create({
         width: 34,
         height: 34,
         borderRadius: 10,
-        backgroundColor: '#028802',
+        backgroundColor: '#102A43',
         alignItems: 'center',
         justifyContent: 'center',
     },
     webAppliedTitle: {
         fontSize: 14,
         fontWeight: '800',
-        color: '#166534',
+        color: '#0B1E30',
         flexShrink: 1,
     },
     webAppliedSub: {
         fontSize: 12.5,
-        color: '#15803D',
+        color: '#0B1E30',
         marginTop: 2,
     },
     webAppliedSubBold: {

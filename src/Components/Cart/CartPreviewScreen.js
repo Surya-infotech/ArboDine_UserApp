@@ -626,9 +626,9 @@ const styles = StyleSheet.create({
     marginRight: theme.spacing.sm,
   },
   comboBadge: {
-    backgroundColor: '#DCFCE7',
+    backgroundColor: '#EEF3F8',
     borderWidth: 1,
-    borderColor: '#86EFAC',
+    borderColor: '#DFC48C',
     paddingHorizontal: 6,
     paddingVertical: 2,
     borderRadius: 4,
@@ -639,7 +639,7 @@ const styles = StyleSheet.create({
   comboBadgeText: {
     fontSize: 10,
     fontWeight: '800',
-    color: '#166534',
+    color: '#0B1E30',
     letterSpacing: 0.5,
   },
   unlimitedBadge: {
@@ -674,7 +674,7 @@ const styles = StyleSheet.create({
   bundleItemsHeading: {
     fontSize: 12,
     fontWeight: '700',
-    color: '#166534',
+    color: '#0B1E30',
     marginBottom: 3,
   },
   unlimitedBundleItemsPreview: {
@@ -721,7 +721,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#fff',
   },
   vegBadge: {
-    borderColor: '#2E7D32',
+    borderColor: '#102A43',
   },
   nonVegBadge: {
     borderColor: '#C62828',
@@ -732,7 +732,7 @@ const styles = StyleSheet.create({
     borderRadius: 4,
   },
   vegDot: {
-    backgroundColor: '#2E7D32',
+    backgroundColor: '#102A43',
   },
   nonVegDot: {
     backgroundColor: '#C62828',
@@ -926,7 +926,7 @@ const styles = StyleSheet.create({
     width: 34,
     height: 34,
     borderRadius: 10,
-    backgroundColor: '#E8F5E9',
+    backgroundColor: '#F7F5EF',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -936,9 +936,9 @@ const styles = StyleSheet.create({
     color: theme.colors.textDark,
   },
   giftCardDetailBox: {
-    backgroundColor: '#ECFDF5',
+    backgroundColor: '#F7F5EF',
     borderWidth: 1,
-    borderColor: '#A7F3D0',
+    borderColor: '#DFC48C',
     borderRadius: theme.borderRadius.md,
     padding: 12,
     gap: 6,
@@ -956,7 +956,7 @@ const styles = StyleSheet.create({
     gap: 5,
     backgroundColor: '#FFFFFF',
     borderWidth: 1,
-    borderColor: '#A7F3D0',
+    borderColor: '#DFC48C',
     borderRadius: 7,
     paddingHorizontal: 8,
     paddingVertical: 3,
@@ -965,7 +965,7 @@ const styles = StyleSheet.create({
     fontFamily: 'monospace',
     fontSize: 12.5,
     fontWeight: '700',
-    color: '#065F46',
+    color: '#0B1E30',
   },
   giftCardPaidText: {
     fontSize: theme.fontSizes.base,
@@ -980,12 +980,12 @@ const styles = StyleSheet.create({
   },
   giftCardMetaLabel: {
     fontSize: 12.5,
-    color: '#047857',
+    color: '#0B1E30',
     fontWeight: '500',
   },
   giftCardMetaValue: {
     fontSize: 12.5,
-    color: '#065F46',
+    color: '#0B1E30',
     fontWeight: '700',
   },
   unlimitedBadgeIcon: {

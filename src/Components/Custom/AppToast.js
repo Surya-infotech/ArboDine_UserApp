@@ -20,7 +20,7 @@ const TOAST_THEMES = {
         border: '#34C759',
         icon: 'check-circle',
         color: '#28A745',
-        iconBg: '#E8F5E9',
+        iconBg: '#F7F5EF',
         defaultTitleKey: 'success',
     },
     error: {

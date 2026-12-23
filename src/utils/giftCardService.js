@@ -159,7 +159,7 @@ const GIFT_CARD_STATUS_KEYS = {
 };
 
 const GIFT_CARD_STATUS_STYLES = {
-    active: { bg: '#E8F5E9', text: '#2E7D32', icon: 'check-circle' },
+    active: { bg: '#F7F5EF', text: '#102A43', icon: 'check-circle' },
     pending_payment: { bg: '#FFF8E1', text: '#F57F17', icon: 'schedule' },
     depleted: { bg: '#ECEFF1', text: '#546E7A', icon: 'hourglass-empty' },
     frozen: { bg: '#E3F2FD', text: '#1565C0', icon: 'ac-unit' },

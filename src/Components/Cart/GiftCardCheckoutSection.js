@@ -216,7 +216,7 @@ const GiftCardCheckoutSection = ({
                 <View style={styles.webBox}>
                     <View style={styles.webBoxHead}>
                         <View style={styles.webHeadLabel}>
-                            <MaterialIcons name="card-giftcard" size={18} color="#028802" />
+                            <MaterialIcons name="card-giftcard" size={18} color="#102A43" />
                             <Text style={styles.webHeadTitle}>{getTranslation('giftcards')}</Text>
                         </View>
                     </View>
@@ -459,7 +459,7 @@ const styles = StyleSheet.create({
         alignItems: 'center',
     },
     giftCardIconBox: {
-        backgroundColor: '#E8F5E9',
+        backgroundColor: '#F7F5EF',
     },
     headerTextCol: {
         flex: 1,
@@ -501,9 +501,9 @@ const styles = StyleSheet.create({
         color: '#FFFFFF',
     },
     appliedRow: {
-        backgroundColor: '#ECFDF5',
+        backgroundColor: '#F7F5EF',
         borderWidth: 1,
-        borderColor: '#A7F3D0',
+        borderColor: '#DFC48C',
         padding: 12,
         borderRadius: theme.borderRadius.md,
         gap: 10,
@@ -525,7 +525,7 @@ const styles = StyleSheet.create({
         gap: 5,
         backgroundColor: '#FFFFFF',
         borderWidth: 1,
-        borderColor: '#A7F3D0',
+        borderColor: '#DFC48C',
         borderRadius: 7,
         paddingHorizontal: 8,
         paddingVertical: 3,
@@ -534,16 +534,16 @@ const styles = StyleSheet.create({
         fontFamily: 'monospace',
         fontWeight: '700',
         fontSize: 12.5,
-        color: '#065F46',
+        color: '#0B1E30',
     },
     appliedBalanceText: {
         fontSize: 12,
-        color: '#047857',
+        color: '#0B1E30',
         fontWeight: '500',
     },
     appliedBalanceVal: {
         fontWeight: '700',
-        color: '#065F46',
+        color: '#0B1E30',
     },
     appliedInputRow: {
         flexDirection: 'row',
@@ -557,7 +557,7 @@ const styles = StyleSheet.create({
     appliedInputLabel: {
         fontSize: 13,
         fontWeight: '600',
-        color: '#065F46',
+        color: '#0B1E30',
     },
     amountInputWrap: {
         flex: 1,
@@ -567,7 +567,7 @@ const styles = StyleSheet.create({
         alignItems: 'center',
         backgroundColor: '#FFFFFF',
         borderWidth: 1,
-        borderColor: '#A7F3D0',
+        borderColor: '#DFC48C',
         borderRadius: 10,
         paddingHorizontal: 10,
         gap: 6,
@@ -638,16 +638,16 @@ const styles = StyleSheet.create({
         paddingHorizontal: 11,
         borderRadius: 999,
         borderWidth: 1,
-        borderColor: '#028802',
+        borderColor: '#102A43',
         backgroundColor: '#FFFFFF',
     },
     webSavedChipActive: {
-        backgroundColor: '#028802',
+        backgroundColor: '#102A43',
     },
     webSavedChipText: {
         fontSize: 12,
         fontWeight: '700',
-        color: '#028802',
+        color: '#102A43',
     },
     webAppliedItem: {
         flexDirection: 'row',
@@ -656,7 +656,7 @@ const styles = StyleSheet.create({
         gap: 10,
         backgroundColor: '#F0FDF4',
         borderWidth: 1,
-        borderColor: '#86EFAC',
+        borderColor: '#DFC48C',
         borderRadius: 12,
         paddingVertical: 8,
         paddingHorizontal: 10,
@@ -677,7 +677,7 @@ const styles = StyleSheet.create({
     webAppliedAvail: {
         fontSize: 12.5,
         fontWeight: '600',
-        color: '#15803D',
+        color: '#0B1E30',
     },
     webAppliedActions: {
         flexDirection: 'row',
@@ -700,7 +700,7 @@ const styles = StyleSheet.create({
         textAlign: 'left',
     },
     webAmountInputFocused: {
-        borderColor: '#028802',
+        borderColor: '#102A43',
     },
     webRemoveBtn: {
         width: 34,

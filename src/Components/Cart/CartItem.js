@@ -298,9 +298,9 @@ const styles = StyleSheet.create({
         gap: theme.spacing.sm,
     },
     comboBadge: {
-        backgroundColor: '#DCFCE7',
+        backgroundColor: '#EEF3F8',
         borderWidth: 1,
-        borderColor: '#86EFAC',
+        borderColor: '#DFC48C',
         paddingHorizontal: 6,
         paddingVertical: 2,
         borderRadius: 4,
@@ -310,7 +310,7 @@ const styles = StyleSheet.create({
     comboBadgeText: {
         fontSize: 10,
         fontWeight: '800',
-        color: '#166534',
+        color: '#0B1E30',
         letterSpacing: 0.5,
     },
     unlimitedBadge: {
@@ -345,7 +345,7 @@ const styles = StyleSheet.create({
     bundleItemsHeading: {
         fontSize: 12,
         fontWeight: '700',
-        color: '#166534',
+        color: '#0B1E30',
         marginBottom: 3,
     },
     unlimitedBundleItemsPreview: {
@@ -380,7 +380,7 @@ const styles = StyleSheet.create({
         backgroundColor: '#fff',
     },
     vegBadge: {
-        borderColor: '#2E7D32',
+        borderColor: '#102A43',
     },
     nonVegBadge: {
         borderColor: '#C62828',
@@ -391,7 +391,7 @@ const styles = StyleSheet.create({
         borderRadius: 4,
     },
     vegDot: {
-        backgroundColor: '#2E7D32',
+        backgroundColor: '#102A43',
     },
     nonVegDot: {
         backgroundColor: '#C62828',
@@ -469,7 +469,7 @@ const styles = StyleSheet.create({
         gap: 5,
         backgroundColor: '#F0FDF4',
         borderWidth: 1,
-        borderColor: '#BBF7D0',
+        borderColor: '#D8E2EC',
         borderRadius: 999,
         paddingHorizontal: 10,
         paddingVertical: 6,
@@ -477,7 +477,7 @@ const styles = StyleSheet.create({
     weightPillText: {
         fontSize: 12,
         fontWeight: '700',
-        color: '#028802',
+        color: '#102A43',
     },
     weightDeleteButton: {
         padding: 6,

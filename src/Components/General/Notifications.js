@@ -36,8 +36,8 @@ const NOTIFICATION_TYPE_CONFIG = {
   },
   table: {
     icon: 'table-restaurant',
-    bg: '#ECFDF5',
-    color: '#059669',
+    bg: '#F7F5EF',
+    color: '#1D4268',
     labelKey: 'table',
   },
   offer: {
@@ -73,7 +73,7 @@ const NOTIFICATION_TYPE_CONFIG = {
   cashback: {
     icon: 'account-balance-wallet',
     bg: '#F0FDF4',
-    color: '#15803D',
+    color: '#0B1E30',
     labelKey: 'cashback',
   },
   general: {

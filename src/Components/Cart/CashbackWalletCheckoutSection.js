@@ -120,7 +120,7 @@ const CashbackWalletCheckoutSection = ({
                 <View style={styles.webBox}>
                     <View style={styles.webBoxHead}>
                         <View style={styles.webHeadLabel}>
-                            <MaterialIcons name="account-balance-wallet" size={18} color="#028802" />
+                            <MaterialIcons name="account-balance-wallet" size={18} color="#102A43" />
                             <Text style={styles.webHeadTitle}>{getTranslation('cashback')}</Text>
                         </View>
                     </View>
@@ -187,7 +187,7 @@ const CashbackWalletCheckoutSection = ({
                             </View>
                             <Switch
                                 value={isChecked}
-                                trackColor={{ false: '#CBD5E1', true: '#A7F3D0' }}
+                                trackColor={{ false: '#CBD5E1', true: '#DFC48C' }}
                                 thumbColor={isChecked ? theme.colors.success : '#F8FAFC'}
                                 onValueChange={(val) =>
                                     onUpdateWallet?.(val ? roundMoney(Math.min(availableWallet, afterGc)) : 0)
@@ -249,7 +249,7 @@ const styles = StyleSheet.create({
         alignItems: 'center',
     },
     walletIconBox: {
-        backgroundColor: '#E8F5E9',
+        backgroundColor: '#F7F5EF',
     },
     headerTextCol: {
         flex: 1,
@@ -272,9 +272,9 @@ const styles = StyleSheet.create({
         flexDirection: 'row',
         justifyContent: 'space-between',
         alignItems: 'center',
-        backgroundColor: '#ECFDF5',
+        backgroundColor: '#F7F5EF',
         borderWidth: 1,
-        borderColor: '#A7F3D0',
+        borderColor: '#DFC48C',
         borderRadius: 8,
         paddingHorizontal: 10,
         paddingVertical: 7,
@@ -282,7 +282,7 @@ const styles = StyleSheet.create({
     walletBreakdownLabel: {
         fontSize: 12.5,
         fontWeight: '600',
-        color: '#065F46',
+        color: '#0B1E30',
     },
     walletBreakdownValue: {
         fontSize: 12.5,
@@ -331,7 +331,7 @@ const styles = StyleSheet.create({
     },
     webAppliedItemActive: {
         backgroundColor: '#F0FDF4',
-        borderColor: '#86EFAC',
+        borderColor: '#DFC48C',
     },
     webToggleLabel: {
         flex: 1,
@@ -351,8 +351,8 @@ const styles = StyleSheet.create({
         justifyContent: 'center',
     },
     webCheckboxChecked: {
-        borderColor: '#028802',
-        backgroundColor: '#028802',
+        borderColor: '#102A43',
+        backgroundColor: '#102A43',
     },
     webToggleText: {
         flex: 1,
@@ -379,7 +379,7 @@ const styles = StyleSheet.create({
         textAlign: 'left',
     },
     webAmountInputFocused: {
-        borderColor: '#028802',
+        borderColor: '#102A43',
     },
 });
 

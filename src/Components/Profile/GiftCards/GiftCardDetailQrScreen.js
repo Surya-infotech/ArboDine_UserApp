@@ -115,7 +115,7 @@ const GiftCardDetailQrScreen = ({ navigation, route }) => {
                     <View style={styles.cardInner}>
                         <View style={styles.cardTitleRow}>
                             <LinearGradient
-                                colors={['#E8F5E9', '#C8E6C9']}
+                                colors={['#F7F5EF', '#E6DEC8']}
                                 style={styles.sectionIconBox}
                             >
                                 <MaterialIcons name="qr-code-2" size={18} color={theme.colors.success} />
@@ -150,7 +150,7 @@ const GiftCardDetailQrScreen = ({ navigation, route }) => {
                         <View style={styles.detailsHeaderRow}>
                             <View style={styles.detailsHeaderLeft}>
                                 <LinearGradient
-                                    colors={['#E8F5E9', '#C8E6C9']}
+                                    colors={['#F7F5EF', '#E6DEC8']}
                                     style={styles.sectionIconBox}
                                 >
                                     <MaterialIcons name="receipt-long" size={18} color={theme.colors.success} />

@@ -345,7 +345,7 @@ const MembershipCheckoutModal = ({
 
             {isRenewMode && checkoutPlan ? (
               <View style={[styles.checkoutQueueNotice, styles.checkoutQueueNoticeGreen]}>
-                <MaterialIcons name="autorenew" size={16} color="#028802" />
+                <MaterialIcons name="autorenew" size={16} color="#102A43" />
                 <Text style={styles.checkoutQueueNoticeGreenText}>
                   {getTranslation('earlyrenewalnotice', {
                     days: computePlanDurationDays(checkoutPlan),
@@ -383,7 +383,7 @@ const MembershipCheckoutModal = ({
                       <Text style={styles.gwTitle}>{gwKey ? getTranslation(gwKey) : ''}</Text>
                       <Text style={styles.gwSubtitle}>{getTranslation(subtitleKey)}</Text>
                     </View>
-                    {selected && <MaterialIcons name="check-circle" size={20} color="#028802" />}
+                    {selected && <MaterialIcons name="check-circle" size={20} color="#102A43" />}
                   </TouchableOpacity>
                 );
               })}
@@ -396,7 +396,7 @@ const MembershipCheckoutModal = ({
               activeOpacity={0.85}
             >
               <LinearGradient
-                colors={isQueueMode ? ['#0F766E', '#0D9488'] : ['#028802', '#026B02']}
+                colors={isQueueMode ? ['#0F766E', '#0D9488'] : ['#102A43', '#0B1E30']}
                 start={{ x: 0, y: 0 }}
                 end={{ x: 1, y: 0 }}
                 style={styles.ctaBtn}
@@ -415,7 +415,7 @@ const MembershipCheckoutModal = ({
               <MaterialIcons name="close" size={20} color="#0F172A" />
             </TouchableOpacity>
             <View style={styles.wvTitleWrap}>
-              <MaterialIcons name="lock" size={16} color="#028802" />
+              <MaterialIcons name="lock" size={16} color="#102A43" />
               <Text style={styles.wvHeaderTitle}>{getTranslation('membershippayment')}</Text>
             </View>
             <View style={styles.wvHeaderSpacer} />
@@ -543,7 +543,7 @@ const styles = StyleSheet.create({
   breakdownTotalText: {
     fontSize: 15.5,
     fontWeight: '800',
-    color: '#028802',
+    color: '#102A43',
   },
   checkoutQueueNotice: {
     flexDirection: 'row',
@@ -566,12 +566,12 @@ const styles = StyleSheet.create({
   },
   checkoutQueueNoticeGreen: {
     backgroundColor: '#F0FDF4',
-    borderColor: '#BBF7D0',
+    borderColor: '#D8E2EC',
   },
   checkoutQueueNoticeGreenText: {
     flex: 1,
     fontSize: 12.5,
-    color: '#166534',
+    color: '#0B1E30',
     fontWeight: '600',
     lineHeight: 18,
   },
@@ -589,7 +589,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#FFFFFF',
   },
   gwRowSelected: {
-    borderColor: '#028802',
+    borderColor: '#102A43',
     backgroundColor: '#F0FDF4',
   },
   gwIconBadge: {

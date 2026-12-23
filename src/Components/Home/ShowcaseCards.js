@@ -8,9 +8,9 @@ import CachedImage from '../Custom/CachedImage';
 
 const TAG_STYLES = {
   'pill-emerald': {
-    bg: '#ECFDF5',
-    border: '#A7F3D0',
-    text: '#028802',
+    bg: '#F7F5EF',
+    border: '#DFC48C',
+    text: '#102A43',
   },
   'pill-amber': {
     bg: '#FEF3C7',
@@ -243,7 +243,7 @@ export const ShowcaseNavCard = ({ name, imageUrl, onPress, style }) => (
         {name}
       </Text>
       <View style={styles.navCardArrowPill}>
-        <MaterialIcons name="chevron-right" size={18} color="#028802" />
+        <MaterialIcons name="chevron-right" size={18} color="#102A43" />
       </View>
     </View>
   </TouchableOpacity>
@@ -352,7 +352,7 @@ const styles = StyleSheet.create({
     borderRadius: 14,
     backgroundColor: '#F0FDF4',
     borderWidth: 1,
-    borderColor: '#DCFCE7',
+    borderColor: '#EEF3F8',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -456,7 +456,7 @@ const styles = StyleSheet.create({
     elevation: 5,
   },
   vegBadge: {
-    borderColor: '#2E7D32',
+    borderColor: '#102A43',
   },
   nonVegBadge: {
     borderColor: '#C62828',
@@ -467,7 +467,7 @@ const styles = StyleSheet.create({
     borderRadius: 5,
   },
   vegDot: {
-    backgroundColor: '#2E7D32',
+    backgroundColor: '#102A43',
   },
   nonVegDot: {
     backgroundColor: '#C62828',

@@ -512,7 +512,7 @@ const styles = StyleSheet.create({
         marginTop: 6,
         fontSize: theme.fontSizes.xs,
         fontWeight: theme.fontWeights.semibold,
-        color: '#028802',
+        color: '#102A43',
     },
     blockedNoteText: {
         marginTop: 6,
@@ -550,7 +550,7 @@ const styles = StyleSheet.create({
         justifyContent: 'space-between',
         backgroundColor: '#F0FDF4',
         borderWidth: 1,
-        borderColor: '#86EFAC',
+        borderColor: '#DFC48C',
         borderRadius: theme.borderRadius.lg,
         padding: theme.spacing.md,
         gap: theme.spacing.sm,
@@ -565,7 +565,7 @@ const styles = StyleSheet.create({
         width: 34,
         height: 34,
         borderRadius: theme.borderRadius.md,
-        backgroundColor: '#028802',
+        backgroundColor: '#102A43',
         justifyContent: 'center',
         alignItems: 'center',
     },
@@ -581,11 +581,11 @@ const styles = StyleSheet.create({
     appliedCode: {
         fontSize: theme.fontSizes.base,
         fontWeight: theme.fontWeights.extrabold,
-        color: '#166534',
+        color: '#0B1E30',
         letterSpacing: 0.4,
     },
     appliedBadge: {
-        backgroundColor: '#DCFCE7',
+        backgroundColor: '#EEF3F8',
         paddingHorizontal: 6,
         paddingVertical: 2,
         borderRadius: 6,
@@ -593,11 +593,11 @@ const styles = StyleSheet.create({
     appliedBadgeText: {
         fontSize: theme.fontSizes.xs,
         fontWeight: theme.fontWeights.bold,
-        color: '#15803D',
+        color: '#0B1E30',
     },
     appliedSavings: {
         fontSize: theme.fontSizes.sm,
-        color: '#15803D',
+        color: '#0B1E30',
         fontWeight: theme.fontWeights.semibold,
         marginTop: 2,
     },
@@ -698,7 +698,7 @@ const styles = StyleSheet.create({
         flex: 1,
     },
     codeChip: {
-        backgroundColor: '#DCFCE7',
+        backgroundColor: '#EEF3F8',
         borderWidth: 1,
         borderStyle: 'dashed',
         borderColor: '#22C55E',
@@ -709,7 +709,7 @@ const styles = StyleSheet.create({
     codeChipText: {
         fontSize: theme.fontSizes.sm,
         fontWeight: theme.fontWeights.extrabold,
-        color: '#166534',
+        color: '#0B1E30',
         letterSpacing: 0.5,
     },
     discountBadgeText: {

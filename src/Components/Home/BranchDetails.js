@@ -480,7 +480,7 @@ const BranchDetails = () => {
                                     <View style={styles.sectionCardInner}>
                                         <View style={styles.sectionHeaderRow}>
                                             <LinearGradient
-                                                colors={['#E8F5E9', '#C8E6C9']}
+                                                colors={['#F7F5EF', '#E6DEC8']}
                                                 style={styles.sectionHeaderIconBox}
                                             >
                                                 <MaterialIcons name="confirmation-number" size={19} color={theme.colors.success} />
@@ -559,20 +559,20 @@ const BranchDetails = () => {
                                                 styles.operatingStatusIconBox,
                                                 {
                                                     backgroundColor: operatingHoursEval.isOpen
-                                                        ? '#DCFCE7'
+                                                        ? '#EEF3F8'
                                                         : (operatingHoursEval.isAfterHours ? '#FEF3C7' : '#FEE2E2'),
                                                 },
                                             ]}>
                                                 <MaterialIcons
                                                     name={operatingHoursEval.isOpen ? "check-circle" : (operatingHoursEval.isAfterHours ? "nights-stay" : "cancel")}
                                                     size={20}
-                                                    color={operatingHoursEval.isOpen ? "#16A34A" : (operatingHoursEval.isAfterHours ? "#D97706" : "#DC2626")}
+                                                    color={operatingHoursEval.isOpen ? "#102A43" : (operatingHoursEval.isAfterHours ? "#D97706" : "#DC2626")}
                                                 />
                                             </View>
                                             <View style={styles.operatingStatusTextWrap}>
                                                 <Text style={[
                                                     styles.operatingStatusTitle,
-                                                    { color: operatingHoursEval.isOpen ? "#16A34A" : (operatingHoursEval.isAfterHours ? "#D97706" : "#DC2626") }
+                                                    { color: operatingHoursEval.isOpen ? "#102A43" : (operatingHoursEval.isAfterHours ? "#D97706" : "#DC2626") }
                                                 ]}>
                                                     {operatingHoursEval.isOpen
                                                         ? getTranslation('opennow')
@@ -1200,7 +1200,7 @@ const styles = StyleSheet.create({
         borderRadius: theme.borderRadius.lg,
         padding: theme.spacing.md,
         borderWidth: 1,
-        borderColor: '#BBF7D0',
+        borderColor: '#D8E2EC',
         borderLeftWidth: 4,
         borderLeftColor: theme.colors.primary,
     },
@@ -1214,7 +1214,7 @@ const styles = StyleSheet.create({
         backgroundColor: '#FFFFFF',
         borderWidth: 1,
         borderStyle: 'dashed',
-        borderColor: '#16A34A',
+        borderColor: '#102A43',
         paddingHorizontal: 8,
         paddingVertical: 3,
         borderRadius: 6,
@@ -1222,7 +1222,7 @@ const styles = StyleSheet.create({
     promoCodeText: {
         fontSize: theme.fontSizes.sm,
         fontWeight: theme.fontWeights.extrabold,
-        color: '#166534',
+        color: '#0B1E30',
         letterSpacing: 0.5,
     },
     promoDiscountText: {
@@ -1244,7 +1244,7 @@ const styles = StyleSheet.create({
     promoMinOrderText: {
         fontSize: theme.fontSizes.xs,
         fontWeight: theme.fontWeights.semibold,
-        color: '#15803D',
+        color: '#0B1E30',
         marginTop: 4,
     },
     galleryGrid: {
@@ -1482,7 +1482,7 @@ const styles = StyleSheet.create({
         backgroundColor: '#F0FDF4',
         borderRadius: theme.borderRadius.lg,
         borderWidth: 1,
-        borderColor: '#BBF7D0',
+        borderColor: '#D8E2EC',
     },
     dayContainer: {
         flexDirection: 'row',
@@ -1500,7 +1500,7 @@ const styles = StyleSheet.create({
         backgroundColor: theme.colors.primary,
     },
     dayDotToday: {
-        backgroundColor: '#16A34A',
+        backgroundColor: '#102A43',
     },
     dayDotClosed: {
         backgroundColor: '#EF4444',
@@ -1511,7 +1511,7 @@ const styles = StyleSheet.create({
         color: theme.colors.textPrimary,
     },
     dayNameToday: {
-        color: '#15803D',
+        color: '#0B1E30',
         fontWeight: theme.fontWeights.bold,
     },
     timeContainer: {
@@ -1528,7 +1528,7 @@ const styles = StyleSheet.create({
     },
     timePillToday: {
         backgroundColor: '#FFFFFF',
-        borderColor: '#86EFAC',
+        borderColor: '#DFC48C',
     },
     timeText: {
         fontSize: theme.fontSizes.sm + 1,
@@ -1536,7 +1536,7 @@ const styles = StyleSheet.create({
         fontWeight: theme.fontWeights.semibold,
     },
     timeTextToday: {
-        color: '#166534',
+        color: '#0B1E30',
         fontWeight: theme.fontWeights.bold,
     },
     closedPill: {
@@ -1592,7 +1592,7 @@ const styles = StyleSheet.create({
     },
     statusBadgeOpen: {
         backgroundColor: '#F0FDF4',
-        borderColor: '#BBF7D0',
+        borderColor: '#D8E2EC',
     },
     statusBadgeAfterHours: {
         backgroundColor: '#FFFBEB',

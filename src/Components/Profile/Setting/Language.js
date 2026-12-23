@@ -162,7 +162,7 @@ const styles = StyleSheet.create({
         marginRight: 14,
     },
     selectedFlagContainer: {
-        backgroundColor: '#E8F5E9',
+        backgroundColor: '#F7F5EF',
         borderWidth: 2,
         borderColor: '#4CAF5030',
     },
@@ -179,7 +179,7 @@ const styles = StyleSheet.create({
         color: '#1F2937',
     },
     selectedLanguageName: {
-        color: '#2E7D32',
+        color: '#102A43',
         fontWeight: '700',
         fontSize: 18,
     },

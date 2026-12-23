@@ -2,13 +2,13 @@ const STATUS_PALETTES = {
     pending: { bg: '#FEF3C7', text: '#D97706', icon: 'schedule' },
     pendingpayment: { bg: '#FFEDD5', text: '#C2410C', icon: 'payments' },
     expired: { bg: '#F3F4F6', text: '#6B7280', icon: 'timer-off' },
-    confirmed: { bg: '#D1FAE5', text: '#059669', icon: 'check-circle' },
+    confirmed: { bg: '#D1FAE5', text: '#1D4268', icon: 'check-circle' },
     rejected: { bg: '#FEE2E2', text: '#DC2626', icon: 'cancel' },
     cancelled: { bg: '#FEE2E2', text: '#DC2626', icon: 'cancel' },
     canceled: { bg: '#FEE2E2', text: '#DC2626', icon: 'cancel' },
     noshow: { bg: '#F3F4F6', text: '#6B7280', icon: 'person-off' },
     seated: { bg: '#DBEAFE', text: '#2563EB', icon: 'event-seat' },
-    completed: { bg: '#D1FAE5', text: '#059669', icon: 'check-circle' },
+    completed: { bg: '#D1FAE5', text: '#1D4268', icon: 'check-circle' },
 };
 
 const DEFAULT_STATUS_PALETTE = { bg: '#F3F4F6', text: '#6B7280', icon: 'info' };

@@ -154,7 +154,7 @@ const BusinessRewardDetailsScreen = () => {
     const getTypeLabel = (t) => (t ? getTranslation(`loyaltytype_${t}`) : '');
     const getTypeTone = (t) => {
         const key = String(t || '').toLowerCase();
-        if (key === 'earn') return { bg: '#dcfce7', text: '#15803d' };
+        if (key === 'earn') return { bg: '#EEF3F8', text: '#0B1E30' };
         if (key.includes('bonus')) return { bg: '#f3e8ff', text: '#6d28d9' };
         if (key === 'redeem') return { bg: '#fef3c7', text: '#b45309' };
         if (key === 'release') return { bg: '#dbeafe', text: '#1d4ed8' };
@@ -176,10 +176,10 @@ const BusinessRewardDetailsScreen = () => {
                 sub: null,
                 icon: 'person-add',
                 bg: '#f0fdf4',
-                border: '#bbf7d0',
-                iconBg: 'rgba(2, 136, 2, 0.12)',
-                iconColor: '#028802',
-                ptsColor: '#15803d',
+                border: '#D8E2EC',
+                iconBg: 'rgba(16, 42, 67, 0.12)',
+                iconColor: '#102A43',
+                ptsColor: '#0B1E30',
             },
             Number(program.firstOrderBonusPoints || 0) > 0 && {
                 key: 'firstOrder',
@@ -324,7 +324,7 @@ const BusinessRewardDetailsScreen = () => {
                     }
                 >
                     <LinearGradient
-                        colors={['#064e3b', '#028802', '#16a34a']}
+                        colors={['#071522', '#102A43', '#102A43']}
                         locations={[0, 0.65, 1]}
                         start={{ x: 0, y: 0 }}
                         end={{ x: 1, y: 1 }}
@@ -359,7 +359,7 @@ const BusinessRewardDetailsScreen = () => {
                                     {getTranslation('loyaltylifetimeearned')}
                                 </Text>
                                 <View style={styles.heroStatValRow}>
-                                    <MaterialIcons name="trending-up" size={16} color="#86EFAC" />
+                                    <MaterialIcons name="trending-up" size={16} color="#DFC48C" />
                                     <Text style={styles.heroStatValue}>
                                         {account?.lifetimeEarned || 0} {getTranslation('loyaltypointsabbr')}
                                     </Text>
@@ -474,7 +474,7 @@ const BusinessRewardDetailsScreen = () => {
 
                                         <View style={styles.rulesSection}>
                                             <View style={styles.rulesSubhead}>
-                                                <MaterialIcons name="info-outline" size={16} color="#10B981" />
+                                                <MaterialIcons name="info-outline" size={16} color="#102A43" />
                                                 <Text style={styles.rulesSubheadText}>{getTranslation('loyaltyearnrules')}</Text>
                                             </View>
                                             {earnRules.map((rule, idx) => (
@@ -536,7 +536,7 @@ const BusinessRewardDetailsScreen = () => {
                             />
                             <View style={styles.cardInner}>
                                 <View style={styles.cardTitleRow}>
-                                    <MaterialIcons name="receipt-long" size={22} color="#10B981" />
+                                    <MaterialIcons name="receipt-long" size={22} color="#102A43" />
                                     <Text style={styles.cardTitle}>{getTranslation('loyaltyledgerhistory')}</Text>
                                 </View>
 
@@ -883,7 +883,7 @@ const styles = StyleSheet.create({
         borderRadius: theme.borderRadius.xl,
         padding: theme.spacing.lg,
         marginBottom: theme.spacing.md,
-        shadowColor: '#028802',
+        shadowColor: '#102A43',
         shadowOffset: { width: 0, height: 6 },
         shadowOpacity: 0.2,
         shadowRadius: 10,
@@ -1129,7 +1129,7 @@ const styles = StyleSheet.create({
         borderRadius: 999,
     },
     ruleBadgeAllowed: {
-        backgroundColor: '#dcfce7',
+        backgroundColor: '#EEF3F8',
     },
     ruleBadgeBlocked: {
         backgroundColor: '#fee2e2',
@@ -1139,7 +1139,7 @@ const styles = StyleSheet.create({
         fontWeight: theme.fontWeights.bold,
     },
     ruleBadgeTextAllowed: {
-        color: '#15803d',
+        color: '#0B1E30',
     },
     ruleBadgeTextBlocked: {
         color: '#b91c1c',
@@ -1227,7 +1227,7 @@ const styles = StyleSheet.create({
         fontWeight: theme.fontWeights.bold,
     },
     pos: {
-        color: '#15803d',
+        color: '#0B1E30',
     },
     neg: {
         color: '#b91c1c',

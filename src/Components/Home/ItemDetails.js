@@ -646,7 +646,7 @@ const styles = StyleSheet.create({
         borderBottomRightRadius: 12,
     },
     selectedAddonItem: {
-        backgroundColor: '#e8f5e9',
+        backgroundColor: '#F7F5EF',
         borderColor: '#28a745',
     },
     addonTextContainer: {
@@ -721,7 +721,7 @@ const styles = StyleSheet.create({
         elevation: 6,
     },
     vegBadge: {
-        borderColor: '#2E7D32',
+        borderColor: '#102A43',
     },
     nonVegBadge: {
         borderColor: '#C62828',
@@ -732,7 +732,7 @@ const styles = StyleSheet.create({
         borderRadius: 5,
     },
     vegDot: {
-        backgroundColor: '#2E7D32',
+        backgroundColor: '#102A43',
     },
     nonVegDot: {
         backgroundColor: '#C62828',

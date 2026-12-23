@@ -449,7 +449,7 @@ const styles = StyleSheet.create({
         marginTop: theme.spacing.sm,
         backgroundColor: "#F0FDF4",
         borderWidth: 1,
-        borderColor: "#BBF7D0",
+        borderColor: "#D8E2EC",
         borderRadius: 9,
         padding: 10,
     },
@@ -467,7 +467,7 @@ const styles = StyleSheet.create({
         width: 7,
         height: 7,
         borderRadius: 3.5,
-        backgroundColor: "#16A34A",
+        backgroundColor: "#102A43",
     },
     unlimitedBundleBoxDot: {
         backgroundColor: "#D97706",
@@ -486,7 +486,7 @@ const styles = StyleSheet.create({
         paddingHorizontal: 6,
         paddingVertical: 1,
         borderRadius: 10,
-        backgroundColor: "#DCFCE7",
+        backgroundColor: "#EEF3F8",
         marginLeft: 2,
     },
     unlimitedBundleCountPill: {
@@ -495,7 +495,7 @@ const styles = StyleSheet.create({
     bundleCountPillText: {
         fontSize: 10,
         fontWeight: "700",
-        color: "#16A34A",
+        color: "#102A43",
     },
     unlimitedBundleCountPillText: {
         color: "#D97706",
@@ -516,7 +516,7 @@ const styles = StyleSheet.create({
         borderRadius: 6,
     },
     bundlePillQty: {
-        backgroundColor: "#DCFCE7",
+        backgroundColor: "#EEF3F8",
         paddingHorizontal: 6,
         paddingVertical: 1,
         borderRadius: 4,
@@ -527,7 +527,7 @@ const styles = StyleSheet.create({
     bundlePillQtyText: {
         fontSize: 11,
         fontWeight: "700",
-        color: "#16A34A",
+        color: "#102A43",
     },
     bundlePillUnlimited: {
         backgroundColor: "#FEF3C7",
@@ -670,12 +670,12 @@ const styles = StyleSheet.create({
     },
     discountRowLabel: {
         fontSize: 14,
-        color: "#028802",
+        color: "#102A43",
         fontWeight: "700",
     },
     discountRowValue: {
         fontSize: 14,
-        color: "#028802",
+        color: "#102A43",
         fontWeight: "800",
     },
     membershipBreakdownSubtext: {
@@ -872,7 +872,7 @@ const styles = StyleSheet.create({
         width: 28,
         height: 28,
         borderRadius: 8,
-        backgroundColor: "#DCFCE7",
+        backgroundColor: "#EEF3F8",
         justifyContent: "center",
         alignItems: "center",
     },
@@ -911,7 +911,7 @@ const styles = StyleSheet.create({
     paymentSummaryDeductionValue: {
         fontSize: 13,
         fontWeight: "700",
-        color: "#028802",
+        color: "#102A43",
     },
     paymentSummaryRemainingLabel: {
         fontSize: 13,
@@ -927,7 +927,7 @@ const styles = StyleSheet.create({
     paymentSummaryCashbackText: {
         fontSize: 13,
         fontWeight: "700",
-        color: "#15803D",
+        color: "#0B1E30",
         flexShrink: 1,
     },
     loyaltyCardBody: {
@@ -943,7 +943,7 @@ const styles = StyleSheet.create({
         paddingVertical: theme.spacing.sm + 4,
         borderRadius: theme.borderRadius.lg,
         borderWidth: 1,
-        borderColor: "#BBF7D0",
+        borderColor: "#D8E2EC",
     },
     loyaltyEarnedLeft: {
         flexDirection: "row",
@@ -961,16 +961,16 @@ const styles = StyleSheet.create({
     loyaltyEarnedTitle: {
         fontSize: theme.fontSizes.md,
         fontWeight: theme.fontWeights.bold,
-        color: "#166534",
+        color: "#0B1E30",
         flexShrink: 1,
     },
     loyaltyEarnedBadge: {
         flexDirection: "row",
         alignItems: "center",
         gap: 4,
-        backgroundColor: "#DCFCE7",
+        backgroundColor: "#EEF3F8",
         borderWidth: 1,
-        borderColor: "#86EFAC",
+        borderColor: "#DFC48C",
         paddingHorizontal: 10,
         paddingVertical: 5,
         borderRadius: 999,
@@ -978,7 +978,7 @@ const styles = StyleSheet.create({
     loyaltyEarnedBadgeText: {
         fontSize: theme.fontSizes.base,
         fontWeight: theme.fontWeights.extrabold,
-        color: "#15803D",
+        color: "#0B1E30",
     },
     loyaltyBreakdownCard: {
         backgroundColor: "#FFFBEB",
@@ -1423,7 +1423,7 @@ const styles = StyleSheet.create({
         backgroundColor: "#fff",
     },
     vegBadge: {
-        borderColor: "#2E7D32",
+        borderColor: "#102A43",
     },
     nonVegBadge: {
         borderColor: "#C62828",
@@ -1434,7 +1434,7 @@ const styles = StyleSheet.create({
         borderRadius: 4,
     },
     vegDot: {
-        backgroundColor: "#2E7D32",
+        backgroundColor: "#102A43",
     },
     nonVegDot: {
         backgroundColor: "#C62828",

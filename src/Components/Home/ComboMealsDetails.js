@@ -803,7 +803,7 @@ const styles = StyleSheet.create({
         elevation: 5,
     },
     badgeSuccess: {
-        backgroundColor: '#16a34a',
+        backgroundColor: '#102A43',
     },
     badgeWarning: {
         backgroundColor: '#d97706',

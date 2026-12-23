@@ -45,7 +45,7 @@ const CustomSplashScreen = ({ onFinish }) => {
           style={styles.logo}
           resizeMode="contain"
         />
-        <Text style={styles.appName}>SavoryOps</Text>
+        <Text style={styles.appName}>ArboDine</Text>
       </Animated.View>
     </View>
   );

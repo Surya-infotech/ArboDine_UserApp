@@ -1,5 +1,5 @@
 /**
- * Centralized Cart Billing & Tax Breakdown Calculator for SavoryOps UserApp.
+ * Centralized Cart Billing & Tax Breakdown Calculator for ArboDine UserApp.
  * Delegates shared billing math to `./billingCalculatorCore`.
  */
 import { computeCoreCartBilling } from "./billingCalculatorCore";

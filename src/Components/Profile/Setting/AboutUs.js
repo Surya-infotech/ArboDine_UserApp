@@ -115,7 +115,7 @@ const AboutUsScreen = () => {
                             resizeMode="contain"
                         />
                     </View>
-                    <Text style={styles.appName}>{appDisplayName || 'SavoryOps'}</Text>
+                    <Text style={styles.appName}>{appDisplayName || 'ArboDine'}</Text>
                     <Text style={styles.appTagline}>{getTranslation('yourrestaurantmanagementsolution')}</Text>
                 </View>
 

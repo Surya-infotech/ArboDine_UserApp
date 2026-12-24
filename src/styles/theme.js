@@ -27,7 +27,7 @@ const theme = {
         accentDark: '#A68240',
         
         // Status Colors
-        success: '#28a745',
+        success: '#102A43',
         error: '#dc3545',
         warning: '#ffc107',
         

@@ -317,7 +317,7 @@ const OrderList = () => {
                             colors={[theme.colors.gradientStart + '20', theme.colors.gradientEnd + '15']}
                             style={styles.emptyIconGradient}
                         >
-                            <MaterialIcons name="receipt-long" size={60} color={theme.colors.success} style={styles.emptyStateIcon} />
+                            <MaterialIcons name="receipt-long" size={60} color={theme.colors.primary} style={styles.emptyStateIcon} />
                         </LinearGradient>
                     </View>
                     <Text style={styles.emptyTitle}>{getTranslation("noorderfound")}</Text>

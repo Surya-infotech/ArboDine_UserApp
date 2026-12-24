@@ -149,7 +149,7 @@ const SignIn = () => {
             const appVersion = Constants?.expoConfig?.version;
 
             const deviceName = brand || modelName || rawDeviceName || `${brand} Device`;
-            const browserdetails = `ArboDine User App v${appVersion}`.trim();
+            const browserdetails = `ArboDine: Order & Dine v${appVersion}`.trim();
 
             return {
                 device: deviceName,
@@ -159,7 +159,7 @@ const SignIn = () => {
             const os = Platform.OS === 'ios' ? 'iOS' : 'Android';
             return {
                 device: `${os} Device`,
-                browserdetails: 'ArboDine User App v1.0.0',
+                browserdetails: 'ArboDine: Order & Dine v1.0.0',
             };
         }
     };

@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "ArboDine: Dine & Food Order",
+    "name": "ArboDine: Order & Dine",
     "slug": "SavoryOpsUserApp",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -18,7 +18,7 @@
     },
     "ios": {
       "jsEngine": "hermes",
-      "displayName": "ArboDine: Dine & Food Order",
+      "displayName": "ArboDine: Order & Dine",
       "supportsTablet": true,
       "infoPlist": {
         "NSCameraUsageDescription": "Allow ArboDine to access your camera to scan table QR codes."
@@ -29,7 +29,7 @@
     },
     "android": {
       "jsEngine": "hermes",
-      "displayName": "ArboDine: Dine & Food Order",
+      "displayName": "ArboDine: Order & Dine",
       "usesCleartextTraffic": true,
       "adaptiveIcon": {
         "foregroundImage": "./assets/Main_Logo.png",
@@ -54,7 +54,7 @@
       ],
       "package": "com.savoryops",
       "googleServicesFile": "./google-services.json",
-      "label": "ArboDine: Dine & Food Order"
+      "label": "ArboDine: Order & Dine"
     },
     "extra": {
       "BACKEND_URL": "http://192.168.31.86:8081",

@@ -1,7 +1,7 @@
-SavoryOps User App
-==================
+ArboDine: Order & Dine
+======================
 
-Customer-facing Expo (React Native) app for SavoryOps.
+Customer-facing Expo (React Native) app for ArboDine.
 
 Requirements
 ------------

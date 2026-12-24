@@ -1484,7 +1484,7 @@ const styles = StyleSheet.create({
     },
     paymentOptionCardSelected: {
         borderColor: '#102A43',
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#F7F5EF',
     },
     paymentOptionIconWrap: {
         width: 44,

@@ -118,7 +118,7 @@ const GiftCardsScreen = () => {
                             style={styles.cardTopAccent}
                         />
                         <View style={styles.emptyContainer}>
-                            <LinearGradient colors={['#EAF7ED', '#D4F0DC']} style={styles.emptyIconCircle}>
+                            <LinearGradient colors={['#EEF3F8', '#D8E2EC']} style={styles.emptyIconCircle}>
                                 <MaterialIcons name="card-giftcard" size={42} color={theme.colors.success} />
                             </LinearGradient>
                             <Text style={styles.emptyTitle}>{getTranslation('gcnogiftcardsfound')}</Text>
@@ -213,7 +213,7 @@ const GiftCardsScreen = () => {
 
                         {giftCards.length === 0 ? (
                             <View style={styles.emptyCardsBox}>
-                                <LinearGradient colors={['#EAF7ED', '#D4F0DC']} style={styles.emptyCardsIconCircle}>
+                                <LinearGradient colors={['#EEF3F8', '#D8E2EC']} style={styles.emptyCardsIconCircle}>
                                     <MaterialIcons name="card-giftcard" size={30} color={theme.colors.success} />
                                 </LinearGradient>
                                 <Text style={styles.emptyCardsTitle}>{getTranslation('gcnogiftcardsfound')}</Text>

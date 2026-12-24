@@ -205,7 +205,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
         }
         .header { 
             text-align: center; 
-            border-bottom: 2px solid #28a745; 
+            border-bottom: 2px solid #102A43; 
             padding-bottom: 10px; 
             margin-bottom: 15px;
             background-color: white;
@@ -227,7 +227,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             margin: 0 95px;
         }
         .header h1 {
-            color: #28a745;
+            color: #102A43;
             margin: 0 0 5px 0;
             font-size: 20px;
         }
@@ -257,7 +257,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             min-width: 0;
         }
         .info-card h3 {
-            color: #28a745;
+            color: #102A43;
             border-bottom: 1px solid #eee;
             padding-bottom: 5px;
             margin: 0 0 10px 0;
@@ -284,7 +284,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             margin-left: 5px;
         }
         .status-badge {
-            background-color: #28a745;
+            background-color: #102A43;
             color: white;
             padding: 2px 6px;
             border-radius: 8px;
@@ -297,7 +297,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             color: white;
         }
         .status-paid {
-            background-color: #28a745;
+            background-color: #102A43;
             color: white;
         }
         .status-refunded {
@@ -327,7 +327,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             text-align: right !important;
         }
         .items-table th { 
-            background-color: #28a745; 
+            background-color: #102A43; 
             color: white;
             font-weight: bold;
             font-size: 11px;
@@ -349,7 +349,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             box-shadow: 0 1px 3px rgba(0,0,0,0.1);
         }
         .summary h3 {
-            color: #28a745;
+            color: #102A43;
             border-bottom: 1px solid #eee;
             padding-bottom: 5px;
             margin: 0 0 10px 0;
@@ -365,10 +365,10 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
         .total-row { 
             font-weight: bold; 
             font-size: 14px; 
-            border-top: 2px solid #28a745; 
+            border-top: 2px solid #102A43; 
             padding-top: 8px;
             margin-top: 8px;
-            color: #28a745;
+            color: #102A43;
         }
         .cancelled-section-title {
             color: #dc2626;
@@ -467,7 +467,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             font-weight: bold;
             font-size: 13px;
             color: #1e293b;
-            border-top: 2px solid #28a745;
+            border-top: 2px solid #102A43;
             padding-top: 6px;
             margin-top: 6px;
         }
@@ -550,7 +550,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
                 </div>
                 ${tableDetailsHTML ? `
                 <div style="margin-top: 8px; padding-top: 8px; border-top: 1px solid #eee;">
-                    <div class="info-item" style="margin-bottom: 6px;"><span class="info-label" style="font-weight: bold; color: #28a745;">${getTranslation("tabledetails")}</span></div>
+                    <div class="info-item" style="margin-bottom: 6px;"><span class="info-label" style="font-weight: bold; color: #102A43;">${getTranslation("tabledetails")}</span></div>
                     ${tableDetailsHTML}
                 </div>
                 ` : ''}
@@ -581,7 +581,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
         </div>
     </div>
 
-    <h3 style="color: #28a745; margin: 0 0 10px 0; font-size: 14px;">${getTranslation("itemordered")}</h3>
+    <h3 style="color: #102A43; margin: 0 0 10px 0; font-size: 14px;">${getTranslation("itemordered")}</h3>
     <table class="items-table">
         <thead>
             <tr>
@@ -639,7 +639,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             if (bundleItems.length > 0) {
                 const includedItemsLabel = getTranslation("includeditems");
                 bundleItemsHtml = `
-                    <div style="margin-top: 6px; padding: 6px 8px; background-color: #F0FDF4; border: 1px solid #EEF3F8; border-radius: 6px;">
+                    <div style="margin-top: 6px; padding: 6px 8px; background-color: #F7F5EF; border: 1px solid #EEF3F8; border-radius: 6px;">
                         <div style="font-size: 9px; font-weight: bold; color: #0B1E30; text-transform: uppercase; margin-bottom: 4px; display: flex; align-items: center; gap: 4px;">
                             <span style="display: inline-block; width: 5px; height: 5px; border-radius: 50%; background-color: #102A43; margin-right: 4px;"></span>
                             ${includedItemsLabel} (${bundleItems.length})
@@ -746,7 +746,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             if (bundleItems.length > 0) {
                 const includedItemsLabel = getTranslation("includeditems");
                 bundleItemsHtml = `
-                    <div style="margin-top: 6px; padding: 6px 8px; background-color: #F0FDF4; border: 1px solid #EEF3F8; border-radius: 6px;">
+                    <div style="margin-top: 6px; padding: 6px 8px; background-color: #F7F5EF; border: 1px solid #EEF3F8; border-radius: 6px;">
                         <div style="font-size: 9px; font-weight: bold; color: #0B1E30; text-transform: uppercase; margin-bottom: 4px; display: flex; align-items: center; gap: 4px;">
                             <span style="display: inline-block; width: 5px; height: 5px; border-radius: 50%; background-color: #102A43; margin-right: 4px;"></span>
                             ${includedItemsLabel} (${bundleItems.length})

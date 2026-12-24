@@ -330,7 +330,7 @@ const styles = StyleSheet.create({
         paddingHorizontal: 10,
     },
     webAppliedItemActive: {
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#F7F5EF',
         borderColor: '#DFC48C',
     },
     webToggleLabel: {

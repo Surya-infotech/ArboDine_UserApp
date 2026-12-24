@@ -163,7 +163,7 @@ const CashbackWalletScreen = () => {
             >
                 {isEmptyState ? (
                     <View style={styles.emptyContainer}>
-                        <LinearGradient colors={['#EAF7ED', '#D4F0DC']} style={styles.emptyIconCircle}>
+                        <LinearGradient colors={['#EEF3F8', '#D8E2EC']} style={styles.emptyIconCircle}>
                             <MaterialIcons name="account-balance-wallet" size={44} color={theme.colors.success} />
                         </LinearGradient>
                         <Text style={styles.emptyTitle}>{getTranslation('cashback')}</Text>
@@ -203,7 +203,7 @@ const CashbackWalletScreen = () => {
                                     style={styles.accountCard}
                                 >
                                     <LinearGradient
-                                        colors={['#0F766E', '#14B8A6']}
+                                        colors={['#0B1E30', '#102A43']}
                                         start={{ x: 0, y: 0 }}
                                         end={{ x: 1, y: 0 }}
                                         style={styles.cardTopAccent}
@@ -218,10 +218,10 @@ const CashbackWalletScreen = () => {
                                                 />
                                             ) : (
                                                 <LinearGradient
-                                                    colors={['#CCFBF1', '#99F6E4']}
+                                                    colors={['#D8E2EC', '#D8E2EC']}
                                                     style={styles.itemIconBox}
                                                 >
-                                                    <MaterialIcons name="storefront" size={22} color="#0F766E" />
+                                                    <MaterialIcons name="storefront" size={22} color="#0B1E30" />
                                                 </LinearGradient>
                                             )}
                                             <View style={styles.accountHeaderInfo}>
@@ -239,13 +239,13 @@ const CashbackWalletScreen = () => {
                                         <View style={styles.cardDivider} />
 
                                         <LinearGradient
-                                            colors={['#F0FDFA', '#E6FFFA']}
+                                            colors={['#F7F5EF', '#F7F5EF']}
                                             start={{ x: 0, y: 0 }}
                                             end={{ x: 1, y: 0 }}
                                             style={styles.walletStatBox}
                                         >
                                             <View style={styles.walletLabelRow}>
-                                                <MaterialIcons name="account-balance-wallet" size={17} color="#0F766E" />
+                                                <MaterialIcons name="account-balance-wallet" size={17} color="#0B1E30" />
                                                 <Text style={styles.statLabel} numberOfLines={1}>
                                                     {getTranslation('walletbalance')}
                                                 </Text>
@@ -411,9 +411,9 @@ const styles = StyleSheet.create({
         color: theme.colors.textPrimary,
     },
     currencyCodePill: {
-        backgroundColor: '#CCFBF1',
+        backgroundColor: '#D8E2EC',
         borderWidth: 1,
-        borderColor: '#99F6E4',
+        borderColor: '#D8E2EC',
         borderRadius: 6,
         paddingHorizontal: 7,
         paddingVertical: 2,
@@ -421,7 +421,7 @@ const styles = StyleSheet.create({
     currencyCodeText: {
         fontSize: 10.5,
         fontWeight: theme.fontWeights.bold,
-        color: '#0F766E',
+        color: '#0B1E30',
     },
     cardDivider: {
         height: 1,
@@ -433,7 +433,7 @@ const styles = StyleSheet.create({
         justifyContent: 'space-between',
         borderRadius: theme.borderRadius.lg,
         borderWidth: 1,
-        borderColor: '#99F6E4',
+        borderColor: '#D8E2EC',
         paddingHorizontal: 14,
         paddingVertical: 11,
         gap: 8,
@@ -446,12 +446,12 @@ const styles = StyleSheet.create({
     statLabel: {
         fontSize: theme.fontSizes.sm,
         fontWeight: theme.fontWeights.semibold,
-        color: '#0F766E',
+        color: '#0B1E30',
     },
     walletStatValue: {
         fontSize: 18,
         fontWeight: theme.fontWeights.extrabold,
-        color: '#0F766E',
+        color: '#0B1E30',
     },
 });
 

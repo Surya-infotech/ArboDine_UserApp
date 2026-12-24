@@ -85,7 +85,7 @@ const LanguageSettingsScreen = () => {
                 </View>
                 {isSelected && (
                     <View style={styles.checkIconContainer}>
-                        <MaterialIcons name="check-circle" size={26} color="#4CAF50" />
+                        <MaterialIcons name="check-circle" size={26} color="#102A43" />
                     </View>
                 )}
             </TouchableOpacity>
@@ -139,10 +139,10 @@ const styles = StyleSheet.create({
         overflow: 'visible',
     },
     selectedLanguageItem: {
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#F7F5EF',
         borderWidth: 2,
-        borderColor: '#4CAF50',
-        shadowColor: '#4CAF50',
+        borderColor: '#102A43',
+        shadowColor: '#102A43',
         shadowOffset: { width: 0, height: 5 },
         shadowOpacity: 0.2,
         shadowRadius: 15,
@@ -164,7 +164,7 @@ const styles = StyleSheet.create({
     selectedFlagContainer: {
         backgroundColor: '#F7F5EF',
         borderWidth: 2,
-        borderColor: '#4CAF5030',
+        borderColor: '#102A4330',
     },
     flag: {
         fontSize: 28,

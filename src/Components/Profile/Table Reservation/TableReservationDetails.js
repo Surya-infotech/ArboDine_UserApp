@@ -459,7 +459,7 @@ const TableReservationDetails = () => {
                         </View>
                         <View style={[styles.detailRow, styles.detailRowPaired]}>
                             <LinearGradient
-                                colors={['#10B98120', '#10B98110']}
+                                colors={['#102A4320', '#102A4310']}
                                 style={styles.detailIconContainer}
                             >
                                 <MaterialIcons name="access-time" size={20} color="#102A43" />

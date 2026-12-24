@@ -146,7 +146,7 @@ export const formatAllowancePeriod = (period, getTranslation) => {
 
 export const getMembershipStatusStyle = (status) => {
   const normalized = String(status || 'active').toLowerCase();
-  if (normalized === 'active') return { bg: '#D1FAE5', text: '#1D4268' };
+  if (normalized === 'active') return { bg: '#D8E2EC', text: '#1D4268' };
   if (normalized === 'scheduled') return { bg: '#DBEAFE', text: '#1D4ED8' };
   if (normalized === 'paused') return { bg: '#FEF3C7', text: '#B45309' };
   if (normalized === 'cancelled') return { bg: '#FEE2E2', text: '#B91C1C' };
@@ -195,7 +195,7 @@ export const formatMembershipDateValue = (iso, formattedFallback = '') => {
 
 export const resolvePlanAccent = (color, fallback = '#102A43') => {
   const normalized = String(color || '').trim().toLowerCase();
-  if (!normalized || normalized === '#0d9488' || normalized === '#0f766e') {
+  if (!normalized || normalized === '#102A43' || normalized === '#0B1E30') {
     return fallback;
   }
   return color;

@@ -127,7 +127,7 @@ const Restaurant_Branch = () => {
                         )}
                         {isSelected && (
                             <View style={styles.imageCheckmark}>
-                                <MaterialIcons name="check-circle" size={22} color="#4CAF50" />
+                                <MaterialIcons name="check-circle" size={22} color="#102A43" />
                             </View>
                         )}
                     </View>
@@ -137,7 +137,7 @@ const Restaurant_Branch = () => {
                         </Text>
                     </View>
                     <View style={styles.arrowContainer}>
-                        <MaterialIcons name="arrow-forward-ios" size={16} color={isSelected ? "#4CAF50" : "#ccc"} />
+                        <MaterialIcons name="arrow-forward-ios" size={16} color={isSelected ? "#102A43" : "#ccc"} />
                     </View>
                 </View>
             </TouchableOpacity>
@@ -179,7 +179,7 @@ const Restaurant_Branch = () => {
                     <View style={styles.searchWrapper}>
                         <View style={styles.searchInputContainer}>
                             <View style={styles.searchIconWrapper}>
-                                <Icon name="search" size={22} color="#4CAF50" />
+                                <Icon name="search" size={22} color="#102A43" />
                             </View>
                             <TextInput
                                 style={styles.searchInput}
@@ -261,10 +261,10 @@ const styles = StyleSheet.create({
         backgroundColor: '#fff',
         borderRadius: 16,
         borderWidth: 2,
-        borderColor: '#4CAF50',
+        borderColor: '#102A43',
         paddingHorizontal: 6,
         paddingVertical: 6,
-        shadowColor: '#4CAF50',
+        shadowColor: '#102A43',
         shadowOffset: {
             width: 0,
             height: 4,
@@ -294,11 +294,11 @@ const styles = StyleSheet.create({
         width: 36,
         height: 36,
         borderRadius: 12,
-        backgroundColor: '#4CAF50',
+        backgroundColor: '#102A43',
         justifyContent: 'center',
         alignItems: 'center',
         marginLeft: 6,
-        shadowColor: '#4CAF50',
+        shadowColor: '#102A43',
         shadowOffset: {
             width: 0,
             height: 3,
@@ -327,12 +327,12 @@ const styles = StyleSheet.create({
         overflow: 'hidden',
     },
     selectedItem: {
-        borderColor: '#4CAF50',
+        borderColor: '#102A43',
         borderWidth: 2.5,
-        shadowColor: '#4CAF50',
+        shadowColor: '#102A43',
         shadowOpacity: 0.25,
         elevation: 8,
-        backgroundColor: '#f9fefb',
+        backgroundColor: '#F7F5EF',
         transform: [{ scale: 1.01 }],
     },
     itemContent: {
@@ -345,7 +345,7 @@ const styles = StyleSheet.create({
         marginRight: 16,
     },
     selectedImageWrapper: {
-        shadowColor: '#4CAF50',
+        shadowColor: '#102A43',
         shadowOffset: {
             width: 0,
             height: 3,
@@ -388,7 +388,7 @@ const styles = StyleSheet.create({
         backgroundColor: '#fff',
         borderRadius: 12,
         padding: 3,
-        shadowColor: '#4CAF50',
+        shadowColor: '#102A43',
         shadowOffset: {
             width: 0,
             height: 2,
@@ -410,7 +410,7 @@ const styles = StyleSheet.create({
         marginBottom: 2,
     },
     selectedText: {
-        color: "#2d5016",
+        color: "#0B1E30",
         fontWeight: "800",
     },
     arrowContainer: {

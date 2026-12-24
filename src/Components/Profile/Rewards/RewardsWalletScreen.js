@@ -225,7 +225,7 @@ const RewardsWalletScreen = () => {
                                     <View style={styles.statsRow}>
                                         <View style={styles.statItem}>
                                             <LinearGradient
-                                                colors={['#10B98120', '#10B98110']}
+                                                colors={['#102A4320', '#102A4310']}
                                                 style={styles.statIconGradient}
                                             >
                                                 <MaterialIcons name="trending-up" size={18} color="#102A43" />

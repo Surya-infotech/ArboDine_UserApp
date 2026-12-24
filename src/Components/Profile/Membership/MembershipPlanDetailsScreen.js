@@ -140,7 +140,7 @@ const MembershipPlanDetailsScreen = () => {
   return (
     <SafeAreaView style={styles.container} edges={['bottom']}>
       <LinearGradient
-        colors={[accentColor, '#22C55E']}
+        colors={[accentColor, '#102A43']}
         start={{ x: 0, y: 0 }}
         end={{ x: 1, y: 0 }}
         style={styles.topAccentBar}
@@ -299,7 +299,7 @@ const MembershipPlanDetailsScreen = () => {
               </View>
             ) : (
               <LinearGradient
-                colors={actionState.mode === 'queue' ? ['#0F766E', '#0D9488'] : ['#102A43', '#0B1E30']}
+                colors={actionState.mode === 'queue' ? ['#0B1E30', '#102A43'] : ['#102A43', '#0B1E30']}
                 start={{ x: 0, y: 0 }}
                 end={{ x: 1, y: 0 }}
                 style={styles.ctaBtn}
@@ -397,7 +397,7 @@ const styles = StyleSheet.create({
     color: '#0B1E30',
   },
   planQueuedChip: {
-    backgroundColor: '#CCFBF1',
+    backgroundColor: '#D8E2EC',
     paddingHorizontal: 10,
     paddingVertical: 5,
     borderRadius: 999,
@@ -405,7 +405,7 @@ const styles = StyleSheet.create({
   planQueuedChipText: {
     fontSize: 11.5,
     fontWeight: '700',
-    color: '#0F766E',
+    color: '#0B1E30',
   },
   heroCard: {
     backgroundColor: '#F8FAFC',
@@ -554,7 +554,7 @@ const styles = StyleSheet.create({
     gap: 8,
   },
   allowancePill: {
-    backgroundColor: '#F0FDF4',
+    backgroundColor: '#F7F5EF',
     borderWidth: 1,
     borderColor: '#D8E2EC',
     borderRadius: 10,

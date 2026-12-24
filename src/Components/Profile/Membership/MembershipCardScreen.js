@@ -240,7 +240,7 @@ const MembershipCardScreen = () => {
         {/* Active & Scheduled Status Banner (Website MembershipPage Parity) */}
         {(activeMembership || scheduledMembership) && (
           <LinearGradient
-            colors={['#F0FDF4', '#F8FAFC']}
+            colors={['#F7F5EF', '#F8FAFC']}
             start={{ x: 0, y: 0 }}
             end={{ x: 1, y: 1 }}
             style={styles.activeBannerCard}
@@ -272,7 +272,7 @@ const MembershipCardScreen = () => {
 
                 {scheduledMembership ? (
                   <View style={styles.statusBannerQueuedRow}>
-                    <MaterialIcons name="schedule" size={14} color="#0F766E" style={styles.scheduleIcon} />
+                    <MaterialIcons name="schedule" size={14} color="#0B1E30" style={styles.scheduleIcon} />
                     <Text style={styles.statusBannerQueuedText}>
                       {getTranslation('queuednext')}:{' '}
                       <Text style={styles.statusBannerQueuedBold}>
@@ -402,7 +402,7 @@ const MembershipCardScreen = () => {
                 ]}
               >
                 <LinearGradient
-                  colors={[accentColor, '#22C55E']}
+                  colors={[accentColor, '#102A43']}
                   start={{ x: 0, y: 0 }}
                   end={{ x: 1, y: 0 }}
                   style={styles.planAccentBar}
@@ -541,7 +541,7 @@ const MembershipCardScreen = () => {
                           </View>
                         ) : (
                           <LinearGradient
-                            colors={actionState.mode === 'queue' ? ['#0F766E', '#0D9488'] : ['#102A43', '#0B1E30']}
+                            colors={actionState.mode === 'queue' ? ['#0B1E30', '#102A43'] : ['#102A43', '#0B1E30']}
                             start={{ x: 0, y: 0 }}
                             end={{ x: 1, y: 0 }}
                             style={styles.ctaBtn}
@@ -817,7 +817,7 @@ const styles = StyleSheet.create({
     borderRadius: 10,
     borderWidth: 1,
     borderColor: '#D8E2EC',
-    backgroundColor: '#F0FDF4',
+    backgroundColor: '#F7F5EF',
   },
   viewDetailsText: {
     color: '#102A43',
@@ -971,7 +971,7 @@ const styles = StyleSheet.create({
   statusBannerQueuedText: {
     flex: 1,
     fontSize: 12.5,
-    color: '#0F766E',
+    color: '#0B1E30',
     fontWeight: '600',
     lineHeight: 18,
   },
@@ -1010,7 +1010,7 @@ const styles = StyleSheet.create({
     gap: 5,
     backgroundColor: '#FFFFFF',
     borderWidth: 1,
-    borderColor: '#CCE8CC',
+    borderColor: '#D8E2EC',
     borderRadius: 10,
     paddingHorizontal: 13,
     paddingVertical: 7,
@@ -1021,16 +1021,16 @@ const styles = StyleSheet.create({
     color: '#0B1E30',
   },
   planCardQueued: {
-    borderColor: '#0F766E',
+    borderColor: '#0B1E30',
   },
   planQueuedChip: {
-    backgroundColor: '#CCFBF1',
+    backgroundColor: '#D8E2EC',
     paddingHorizontal: 9,
     paddingVertical: 4,
     borderRadius: 999,
   },
   planQueuedChipText: {
-    color: '#0F766E',
+    color: '#0B1E30',
     fontSize: 11,
     fontWeight: '700',
   },

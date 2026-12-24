@@ -132,12 +132,12 @@ const styles = StyleSheet.create({
         paddingHorizontal: 8,
         paddingVertical: 2,
         borderRadius: 999,
-        backgroundColor: "#0D94881F",
+        backgroundColor: "#102A431F",
     },
     paymentProviderPillText: {
         fontSize: 11,
         fontWeight: theme.fontWeights.bold,
-        color: "#0F766E",
+        color: "#0B1E30",
     },
     paymentTxnRefText: {
         marginTop: 2,
@@ -447,7 +447,7 @@ const styles = StyleSheet.create({
     },
     itemBundleBox: {
         marginTop: theme.spacing.sm,
-        backgroundColor: "#F0FDF4",
+        backgroundColor: "#F7F5EF",
         borderWidth: 1,
         borderColor: "#D8E2EC",
         borderRadius: 9,

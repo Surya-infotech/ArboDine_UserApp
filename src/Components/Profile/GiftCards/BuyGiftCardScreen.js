@@ -533,7 +533,7 @@ const styles = StyleSheet.create({
     },
     gatewayOptionActive: {
         borderColor: theme.colors.success,
-        backgroundColor: '#F2FBF5',
+        backgroundColor: '#F7F5EF',
     },
     gatewayText: {
         fontSize: theme.fontSizes.base,

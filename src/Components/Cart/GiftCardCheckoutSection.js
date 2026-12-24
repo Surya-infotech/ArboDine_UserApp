@@ -552,7 +552,7 @@ const styles = StyleSheet.create({
         gap: 12,
         paddingTop: 8,
         borderTopWidth: 1,
-        borderTopColor: '#D1FAE5',
+        borderTopColor: '#D8E2EC',
     },
     appliedInputLabel: {
         fontSize: 13,
@@ -654,7 +654,7 @@ const styles = StyleSheet.create({
         alignItems: 'center',
         justifyContent: 'space-between',
         gap: 10,
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#F7F5EF',
         borderWidth: 1,
         borderColor: '#DFC48C',
         borderRadius: 12,
@@ -672,7 +672,7 @@ const styles = StyleSheet.create({
     webAppliedCode: {
         fontSize: 12.8,
         fontWeight: '800',
-        color: '#14532D',
+        color: '#0B1E30',
     },
     webAppliedAvail: {
         fontSize: 12.5,

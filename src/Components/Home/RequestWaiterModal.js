@@ -373,7 +373,7 @@ const styles = StyleSheet.create({
         borderColor: '#EEEEEE',
     },
     optionCardSelected: {
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#F7F5EF',
         borderColor: theme.colors.primary,
     },
     optionIconBox: {

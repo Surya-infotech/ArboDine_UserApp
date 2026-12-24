@@ -505,7 +505,7 @@ const styles = StyleSheet.create({
         backgroundColor: '#FEE2E2',
     },
     signinIconContainer: {
-        backgroundColor: '#D1FAE5',
+        backgroundColor: '#D8E2EC',
     },
     listText: {
         fontSize: 16,

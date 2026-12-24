@@ -248,7 +248,7 @@ const BusinessDetails = () => {
                             {!!branch.phone && (
                                 <View style={styles.infoRow}>
                                     <LinearGradient
-                                        colors={['#10B98120', '#10B98110']}
+                                        colors={['#102A4320', '#102A4310']}
                                         style={styles.branchDetailIconBox}
                                     >
                                         <Icon name="phone" size={15} color="#102A43" />
@@ -1163,7 +1163,7 @@ const styles = StyleSheet.create({
         flexDirection: 'row',
         alignItems: 'center',
         justifyContent: 'space-between',
-        backgroundColor: '#0F766E',
+        backgroundColor: '#0B1E30',
         borderRadius: 14,
         padding: 14,
         marginBottom: 14,
@@ -1183,7 +1183,7 @@ const styles = StyleSheet.create({
         fontSize: 14.5,
     },
     vipBannerSub: {
-        color: '#CCFBF1',
+        color: '#D8E2EC',
         fontSize: 12,
         marginTop: 1,
     },

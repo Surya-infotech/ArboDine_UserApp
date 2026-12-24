@@ -330,7 +330,7 @@ const MembershipCheckoutModal = ({
 
             {isQueueMode && activeMembership?.endDate ? (
               <View style={[styles.checkoutQueueNotice, styles.checkoutQueueNoticeTeal]}>
-                <MaterialIcons name="schedule" size={16} color="#0F766E" />
+                <MaterialIcons name="schedule" size={16} color="#0B1E30" />
                 <Text style={styles.checkoutQueueNoticeTealText}>
                   {getTranslation('queuedmembershipnotice', {
                     date: formatMembershipDateValue(activeMembership.endDate, activeMembership.endDateFormatted),
@@ -396,7 +396,7 @@ const MembershipCheckoutModal = ({
               activeOpacity={0.85}
             >
               <LinearGradient
-                colors={isQueueMode ? ['#0F766E', '#0D9488'] : ['#102A43', '#0B1E30']}
+                colors={isQueueMode ? ['#0B1E30', '#102A43'] : ['#102A43', '#0B1E30']}
                 start={{ x: 0, y: 0 }}
                 end={{ x: 1, y: 0 }}
                 style={styles.ctaBtn}
@@ -554,18 +554,18 @@ const styles = StyleSheet.create({
     borderWidth: 1,
   },
   checkoutQueueNoticeTeal: {
-    backgroundColor: '#F0FDFA',
-    borderColor: '#99F6E4',
+    backgroundColor: '#F7F5EF',
+    borderColor: '#D8E2EC',
   },
   checkoutQueueNoticeTealText: {
     flex: 1,
     fontSize: 12.5,
-    color: '#0F766E',
+    color: '#0B1E30',
     fontWeight: '600',
     lineHeight: 18,
   },
   checkoutQueueNoticeGreen: {
-    backgroundColor: '#F0FDF4',
+    backgroundColor: '#F7F5EF',
     borderColor: '#D8E2EC',
   },
   checkoutQueueNoticeGreenText: {
@@ -590,7 +590,7 @@ const styles = StyleSheet.create({
   },
   gwRowSelected: {
     borderColor: '#102A43',
-    backgroundColor: '#F0FDF4',
+    backgroundColor: '#F7F5EF',
   },
   gwIconBadge: {
     width: 40,

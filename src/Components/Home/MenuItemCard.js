@@ -327,7 +327,7 @@ const styles = StyleSheet.create({
         gap: 6,
     },
     weightBadge: {
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#F7F5EF',
         borderWidth: 1,
         borderColor: '#D8E2EC',
         paddingHorizontal: 6,

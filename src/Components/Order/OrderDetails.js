@@ -532,8 +532,8 @@ const OrderDetail = () => {
 
                     {order.paymentmethod ? (
                         <View style={styles.infoRow}>
-                            <LinearGradient colors={["#0D948820", "#0D948810"]} style={styles.infoIconContainer}>
-                                <MaterialIcons name="payments" size={20} color="#0D9488" />
+                            <LinearGradient colors={["#102A4320", "#102A4310"]} style={styles.infoIconContainer}>
+                                <MaterialIcons name="payments" size={20} color="#102A43" />
                             </LinearGradient>
                             <View style={styles.paymentMethodDetailsWrap}>
                                 <View style={styles.paymentMethodTopRow}>
@@ -609,7 +609,7 @@ const OrderDetail = () => {
                             <Text style={styles.sectionTitle}>{getTranslation("locationdetails")}</Text>
                         </View>
                         <View style={styles.sectionContainer}>
-                            <LinearGradient colors={["#4CAF5020", "#4CAF5010"]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={styles.cardTopAccent} />
+                            <LinearGradient colors={["#102A4320", "#102A4310"]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={styles.cardTopAccent} />
                             <View style={[styles.tableDetailRow, styles.tableDetailRowLast]}>
                                 <LinearGradient colors={[theme.colors.primary + "20", theme.colors.primary + "10"]} style={styles.tableDetailIconContainer}>
                                     <MaterialIcons name={getLocationAddressTypeIcon(locationDetails.addresstype)} size={20} color={theme.colors.primary} />

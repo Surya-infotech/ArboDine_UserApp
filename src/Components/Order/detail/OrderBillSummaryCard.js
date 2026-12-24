@@ -366,7 +366,7 @@ const OrderBillSummaryCard = ({ order, bill, getTranslation }) => {
                         <View style={styles.loyaltyCardBody}>
                             {loyaltyPointsEarned > 0 && (
                                 <LinearGradient
-                                    colors={["#F0FDF4", "#F7F5EF"]}
+                                    colors={["#F7F5EF", "#F7F5EF"]}
                                     start={{ x: 0, y: 0 }}
                                     end={{ x: 1, y: 1 }}
                                     style={styles.loyaltyEarnedBanner}

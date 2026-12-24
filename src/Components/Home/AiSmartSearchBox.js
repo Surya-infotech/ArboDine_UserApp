@@ -152,7 +152,7 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     borderWidth: 1,
     borderColor: '#D8E2EC',
-    backgroundColor: '#F0FDF4',
+    backgroundColor: '#F7F5EF',
   },
   input: {
     flex: 1,

@@ -350,7 +350,7 @@ const styles = StyleSheet.create({
     width: 28,
     height: 28,
     borderRadius: 14,
-    backgroundColor: '#F0FDF4',
+    backgroundColor: '#F7F5EF',
     borderWidth: 1,
     borderColor: '#EEF3F8',
     alignItems: 'center',

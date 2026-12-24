@@ -343,7 +343,7 @@ const CouponSection = ({
                                                         <Text style={styles.codeChipText}>{item.couponcode}</Text>
                                                     </View>
                                                     {String(item.eligibility || '').toLowerCase() === 'members_only' && (
-                                                        <View style={[styles.codeChip, { backgroundColor: '#0D9488' }]}>
+                                                        <View style={[styles.codeChip, { backgroundColor: '#102A43' }]}>
                                                             <Text style={[styles.codeChipText, { color: '#FFFFFF', fontSize: 10 }]}>{getTranslation('membersonly')}</Text>
                                                         </View>
                                                     )}
@@ -548,7 +548,7 @@ const styles = StyleSheet.create({
         flexDirection: 'row',
         alignItems: 'center',
         justifyContent: 'space-between',
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#F7F5EF',
         borderWidth: 1,
         borderColor: '#DFC48C',
         borderRadius: theme.borderRadius.lg,
@@ -701,7 +701,7 @@ const styles = StyleSheet.create({
         backgroundColor: '#EEF3F8',
         borderWidth: 1,
         borderStyle: 'dashed',
-        borderColor: '#22C55E',
+        borderColor: '#102A43',
         borderRadius: 6,
         paddingHorizontal: 8,
         paddingVertical: 3,

@@ -655,7 +655,7 @@ const styles = StyleSheet.create({
     redeemPill: {
         flexDirection: 'row',
         alignItems: 'center',
-        backgroundColor: '#EAF7ED',
+        backgroundColor: '#EEF3F8',
         borderRadius: 16,
         paddingLeft: 10,
         paddingRight: 4,
@@ -717,7 +717,7 @@ const styles = StyleSheet.create({
         lineHeight: 16,
     },
     appliedCard: {
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#F7F5EF',
         borderWidth: 1,
         borderColor: '#DFC48C',
         borderRadius: theme.borderRadius.lg,
@@ -823,7 +823,7 @@ const styles = StyleSheet.create({
     },
     earnBanner: {
         marginTop: 8,
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#F7F5EF',
         borderColor: '#D8E2EC',
         borderWidth: 1,
         borderRadius: theme.borderRadius.md,
@@ -902,7 +902,7 @@ const styles = StyleSheet.create({
         alignItems: 'center',
         justifyContent: 'center',
         gap: 6,
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#F7F5EF',
         borderWidth: 1,
         borderColor: '#D8E2EC',
         borderRadius: theme.borderRadius.md,
@@ -963,7 +963,7 @@ const styles = StyleSheet.create({
     },
     presetChipActive: {
         borderColor: theme.colors.success,
-        backgroundColor: '#EAF7ED',
+        backgroundColor: '#EEF3F8',
     },
     presetText: {
         fontSize: theme.fontSizes.xs,
@@ -1109,7 +1109,7 @@ const styles = StyleSheet.create({
         alignItems: 'center',
         justifyContent: 'space-between',
         gap: 10,
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#F7F5EF',
         borderWidth: 1,
         borderColor: '#DFC48C',
         borderRadius: 14,

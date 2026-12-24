@@ -327,7 +327,7 @@ const BranchDetails = () => {
                                     style={styles.membershipTouch}
                                 >
                                     <LinearGradient
-                                        colors={['#0F766E', '#0D9488']}
+                                        colors={['#0B1E30', '#102A43']}
                                         start={{ x: 0, y: 0 }}
                                         end={{ x: 1, y: 0 }}
                                         style={styles.membershipBanner}
@@ -1093,7 +1093,7 @@ const styles = StyleSheet.create({
         fontSize: theme.fontSizes.base,
     },
     membershipSub: {
-        color: '#CCFBF1',
+        color: '#D8E2EC',
         fontSize: theme.fontSizes.xs + 1,
         marginTop: 2,
     },
@@ -1196,7 +1196,7 @@ const styles = StyleSheet.create({
         gap: theme.spacing.sm,
     },
     promoCouponCard: {
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#F7F5EF',
         borderRadius: theme.borderRadius.lg,
         padding: theme.spacing.md,
         borderWidth: 1,
@@ -1479,7 +1479,7 @@ const styles = StyleSheet.create({
         borderBottomColor: '#F3F4F6',
     },
     hoursRowToday: {
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#F7F5EF',
         borderRadius: theme.borderRadius.lg,
         borderWidth: 1,
         borderColor: '#D8E2EC',
@@ -1591,7 +1591,7 @@ const styles = StyleSheet.create({
         alignItems: 'center',
     },
     statusBadgeOpen: {
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#F7F5EF',
         borderColor: '#D8E2EC',
     },
     statusBadgeAfterHours: {

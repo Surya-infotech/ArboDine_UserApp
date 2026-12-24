@@ -72,7 +72,7 @@ const NOTIFICATION_TYPE_CONFIG = {
   },
   cashback: {
     icon: 'account-balance-wallet',
-    bg: '#F0FDF4',
+    bg: '#F7F5EF',
     color: '#0B1E30',
     labelKey: 'cashback',
   },

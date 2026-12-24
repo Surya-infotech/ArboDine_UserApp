@@ -175,7 +175,7 @@ const BusinessRewardDetailsScreen = () => {
                 value: `+${program.signupBonusPoints} ${getTranslation('loyaltypointsabbr')}`,
                 sub: null,
                 icon: 'person-add',
-                bg: '#f0fdf4',
+                bg: '#F7F5EF',
                 border: '#D8E2EC',
                 iconBg: 'rgba(16, 42, 67, 0.12)',
                 iconColor: '#102A43',

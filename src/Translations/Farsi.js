@@ -391,7 +391,7 @@ export default {
   daysago: "${count} روز پیش",
   deleteallnotificationsconfirm: "آیا مطمئن هستید که می‌خواهید همه اعلان‌ها را حذف کنید؟",
   warning: "هشدار",
-  savoryopsupdate: "به‌روزرسانی ArboDine",
+  arbodineupdate: "به‌روزرسانی ArboDine",
   notavailable: "ناموجود",
   am: "ق.ظ",
   pm: "ب.ظ",

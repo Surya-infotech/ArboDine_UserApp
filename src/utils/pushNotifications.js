@@ -16,7 +16,7 @@ let registerGeneration = 0;
 let loggingOutInProgress = false;
 let didWarnExpoGoPush = false;
 
-export const CUSTOMER_PUSH_TOKEN_KEY = "SAVORYOPS_CUSTOMER_PUSH_TOKEN";
+export const CUSTOMER_PUSH_TOKEN_KEY = "ARBODINE_CUSTOMER_PUSH_TOKEN";
 
 const isAndroidExpoGo = () =>
   Platform.OS === "android" && typeof isRunningInExpoGo === "function" && isRunningInExpoGo();
@@ -350,7 +350,7 @@ async function handleIncomingNotification(notification) {
   const content = notification?.request?.content || {};
   const data = content?.data || {};
   const rawTitle = content?.title || data?.title || "";
-  const titleKey = rawTitle ? null : "savoryopsupdate";
+  const titleKey = rawTitle ? null : "arbodineupdate";
   const message = content?.body || data?.body || "";
   const { targetScreen, targetParams } = buildTargetNavigation(data);
 

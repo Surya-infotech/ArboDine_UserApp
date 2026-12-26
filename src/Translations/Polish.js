@@ -391,7 +391,7 @@ export default {
   daysago: "${count} dn. temu",
   deleteallnotificationsconfirm: "Czy na pewno chcesz usunąć wszystkie powiadomienia?",
   warning: "Ostrzeżenie",
-  savoryopsupdate: "Aktualizacja ArboDine",
+  arbodineupdate: "Aktualizacja ArboDine",
   notavailable: "Brak",
   am: "AM",
   pm: "PM",

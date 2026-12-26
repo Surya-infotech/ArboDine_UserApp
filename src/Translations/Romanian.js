@@ -391,7 +391,7 @@ export default {
   daysago: "acum ${count}z",
   deleteallnotificationsconfirm: "Sigur doriți să ștergeți toate notificările?",
   warning: "Avertisment",
-  savoryopsupdate: "Actualizare ArboDine",
+  arbodineupdate: "Actualizare ArboDine",
   notavailable: "N/A",
   am: "AM",
   pm: "PM",

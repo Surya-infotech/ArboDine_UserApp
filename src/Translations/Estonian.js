@@ -391,7 +391,7 @@ export default {
   daysago: "${count} p tagasi",
   deleteallnotificationsconfirm: "Kas olete kindel, et soovite kõik teavitused kustutada?",
   warning: "Hoiatus",
-  savoryopsupdate: "ArboDine värskendus",
+  arbodineupdate: "ArboDine värskendus",
   notavailable: "Puudub",
   am: "AM",
   pm: "PM",

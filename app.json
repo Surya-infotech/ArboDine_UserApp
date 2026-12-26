@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "ArboDine: Order & Dine",
-    "slug": "SavoryOpsUserApp",
+    "slug": "arbodine",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/Main_Logo.png",
@@ -52,7 +52,7 @@
         "android.permission.READ_MEDIA_IMAGES",
         "android.permission.READ_MEDIA_VIDEO"
       ],
-      "package": "com.savoryops",
+      "package": "com.arbodine.app",
       "googleServicesFile": "./google-services.json",
       "label": "ArboDine: Order & Dine"
     },

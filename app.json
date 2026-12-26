@@ -2,6 +2,7 @@
   "expo": {
     "name": "ArboDine: Order & Dine",
     "slug": "arbodine",
+    "owner": "arbordy-business-solutions-llp",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/Main_Logo.png",
@@ -54,12 +55,16 @@
       ],
       "package": "com.arbodine.app",
       "googleServicesFile": "./google-services.json",
-      "label": "ArboDine: Order & Dine"
+      "label": "ArboDine: Order & Dine",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "extra": {
       "BACKEND_URL": "http://192.168.31.86:8081",
       "eas": {
-        "projectId": "70a555fd-1cc0-4341-8421-368de9dfec28"
+        "projectId": "8b06f4ae-67ba-4b10-ade5-e524d143fccc"
       }
     },
     "permissions": [

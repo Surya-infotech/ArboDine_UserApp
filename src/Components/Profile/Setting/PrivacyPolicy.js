@@ -29,13 +29,13 @@ const PrivacyPolicyScreen = () => {
     }, [navigation, getTranslation]);
 
     const handleEmailPress = () => {
-        Linking.openURL('mailto:info@savoryops.com').catch((err) =>
+        Linking.openURL('mailto:info@arbodine.com').catch((err) =>
             console.log('Error opening mail:', err)
         );
     };
 
     const handleWebsitePress = () => {
-        Linking.openURL('https://savoryops.com').catch((err) =>
+        Linking.openURL('https://arbodine.com').catch((err) =>
             console.log('Error opening url:', err)
         );
     };
@@ -97,7 +97,7 @@ const PrivacyPolicyScreen = () => {
                     <Text style={styles.paragraph}>
                         This Privacy Policy governs the collection, processing, storage, and protection of data within the{' '}
                         <Text style={styles.boldText}>ArboDine: Order &amp; Dine</Text> mobile application (&ldquo;UserApp&rdquo;) operated by ArboDine Technologies (&ldquo;ArboDine&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) and accessible at{' '}
-                        <Text style={styles.linkText} onPress={handleWebsitePress}>https://savoryops.com</Text>.
+                        <Text style={styles.linkText} onPress={handleWebsitePress}>https://arbodine.com</Text>.
                     </Text>
 
                     <Text style={styles.paragraph}>
@@ -611,7 +611,7 @@ const PrivacyPolicyScreen = () => {
                         </View>
                         <View style={styles.contactDetails}>
                             <Text style={styles.contactRole}>Technical Support & Privacy Inquiries</Text>
-                            <Text style={styles.contactValue}>info@savoryops.com</Text>
+                            <Text style={styles.contactValue}>info@arbodine.com</Text>
                             <Text style={styles.contactNote}>Account assistance and privacy queries</Text>
                         </View>
                         <MaterialIcons name="open-in-new" size={18} color="#94A3B8" />

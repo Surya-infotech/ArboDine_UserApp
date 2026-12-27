@@ -372,7 +372,6 @@ export default {
   whatsapp: "واتساپ",
   noshow: "عدم حضور",
   seated: "نشسته",
-  demouser: "کاربر آزمایشی",
   or: "یا",
   deal: "پیشنهاد ویژه",
   includeditems: "اقلام شامل‌شده",

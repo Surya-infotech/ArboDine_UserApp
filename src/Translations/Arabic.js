@@ -372,7 +372,6 @@ export default {
   whatsapp: "واتساب",
   noshow: "لم يحضر",
   seated: "جالس",
-  demouser: "مستخدم تجريبي",
   or: "أو",
   deal: "عرض",
   includeditems: "العناصر المضمنة",

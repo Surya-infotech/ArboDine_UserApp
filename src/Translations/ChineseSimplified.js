@@ -372,7 +372,6 @@ export default {
   whatsapp: "WhatsApp",
   noshow: "未到店",
   seated: "已入座",
-  demouser: "演示用户",
   or: "或",
   deal: "优惠套餐",
   includeditems: "包含菜品",

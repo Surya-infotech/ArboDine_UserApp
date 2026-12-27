@@ -372,7 +372,6 @@ export default {
   whatsapp: "WhatsApp",
   noshow: "Μη Εμφάνιση",
   seated: "Καθισμένος",
-  demouser: "Δοκιμαστικός Χρήστης",
   or: "Ή",
   deal: "Προσφορά",
   includeditems: "Περιλαμβανόμενα είδη",

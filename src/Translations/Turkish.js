@@ -372,7 +372,6 @@ export default {
   whatsapp: "WhatsApp",
   noshow: "Gelmedi",
   seated: "Oturtuldu",
-  demouser: "Demo Kullanıcı",
   or: "VEYA",
   deal: "Fırsat",
   includeditems: "Dahil Olan Ürünler",

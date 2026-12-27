@@ -372,7 +372,6 @@ export default {
   whatsapp: "WhatsApp",
   noshow: "Neprezentare",
   seated: "Așezat la masă",
-  demouser: "Utilizator demo",
   or: "SAU",
   deal: "Ofertă",
   includeditems: "Produse incluse",

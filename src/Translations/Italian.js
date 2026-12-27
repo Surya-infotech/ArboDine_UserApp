@@ -372,7 +372,6 @@ export default {
   whatsapp: "WhatsApp",
   noshow: "Non Presentato",
   seated: "Seduto",
-  demouser: "Utente Demo",
   or: "O",
   deal: "Offerta",
   includeditems: "Articoli inclusi",

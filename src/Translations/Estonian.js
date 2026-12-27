@@ -372,7 +372,6 @@ export default {
   whatsapp: "WhatsApp",
   noshow: "Ei ilmunud kohale",
   seated: "Lauas",
-  demouser: "Demokasutaja",
   or: "VÕI",
   deal: "Pakkumine",
   includeditems: "Sisaldab tooteid",

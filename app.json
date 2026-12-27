@@ -62,7 +62,7 @@
       ]
     },
     "extra": {
-      "BACKEND_URL": "http://192.168.31.86:8081",
+      "BACKEND_URL": "https://backend.arbodine.com",
       "eas": {
         "projectId": "8b06f4ae-67ba-4b10-ade5-e524d143fccc"
       }

@@ -1,21 +1,21 @@
 {
   "project_info": {
-    "project_number": "166494710636",
-    "project_id": "savoryops-notification",
-    "storage_bucket": "savoryops-notification.firebasestorage.app"
+    "project_number": "304936126950",
+    "project_id": "arbordy-business-solutions",
+    "storage_bucket": "arbordy-business-solutions.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:166494710636:android:6977623fa2d80b8cf1e149",
+        "mobilesdk_app_id": "1:304936126950:android:0ae51421eb422452b56e27",
         "android_client_info": {
-          "package_name": "com.savoryops"
+          "package_name": "com.arbodine.app"
         }
       },
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyAb9pJKsEJcIh9rLWjt6Rkox5aM20ZbK0w"
+          "current_key": "AIzaSyBHGuDfLC4rHOS1HMN9R5HEuimjzg_-h00"
         }
       ],
       "services": {

@@ -18,6 +18,7 @@
       }
     },
     "ios": {
+      "bundleIdentifier": "com.arbodine.app",
       "jsEngine": "hermes",
       "displayName": "ArboDine: Order & Dine",
       "supportsTablet": true,

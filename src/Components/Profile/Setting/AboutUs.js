@@ -26,9 +26,9 @@ const AboutUsScreen = () => {
     const appDisplayVersion = String(Constants.expoConfig?.version ?? '').trim();
 
     const [aboutDescription, setAboutDescription] = useState('');
-    const [contactEmail, setContactEmail] = useState('');
-    const [phone, setPhone] = useState('');
-    const [maintainedBy, setMaintainedBy] = useState('');
+    const [contactEmail, setContactEmail] = useState('info@arbodine.com');
+    const [phone, setPhone] = useState('+91 9028376829');
+    const [maintainedBy, setMaintainedBy] = useState('ARBORDY BUSINESS SOLUTIONS LLP');
     const [copyrightText, setCopyrightText] = useState('');
     const [refreshing, setRefreshing] = useState(false);
 

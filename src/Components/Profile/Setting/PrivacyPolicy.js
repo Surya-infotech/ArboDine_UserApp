@@ -612,7 +612,7 @@ const PrivacyPolicyScreen = () => {
                         <View style={styles.contactDetails}>
                             <Text style={styles.contactRole}>Technical Support & Privacy Inquiries</Text>
                             <Text style={styles.contactValue}>info@arbodine.com</Text>
-                            <Text style={styles.contactNote}>Account assistance and privacy queries</Text>
+                            <Text style={styles.contactNote}>Account assistance and privacy queries (+91 9028376829)</Text>
                         </View>
                         <MaterialIcons name="open-in-new" size={18} color="#94A3B8" />
                     </TouchableOpacity>

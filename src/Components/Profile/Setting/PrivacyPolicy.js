@@ -96,7 +96,7 @@ const PrivacyPolicyScreen = () => {
 
                     <Text style={styles.paragraph}>
                         This Privacy Policy governs the collection, processing, storage, and protection of data within the{' '}
-                        <Text style={styles.boldText}>ArboDine: Order &amp; Dine</Text> mobile application (&ldquo;UserApp&rdquo;) operated by ArboDine Technologies (&ldquo;ArboDine&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) and accessible at{' '}
+                        <Text style={styles.boldText}>ArboDine: Order &amp; Dine</Text> mobile application (&ldquo;UserApp&rdquo;) operated by ARBORDY BUSINESS SOLUTIONS LLP (&ldquo;ArboDine&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) and accessible at{' '}
                         <Text style={styles.linkText} onPress={handleWebsitePress}>https://arbodine.com</Text>.
                     </Text>
 
@@ -623,8 +623,8 @@ const PrivacyPolicyScreen = () => {
                         </View>
                         <View style={styles.contactDetails}>
                             <Text style={styles.contactRole}>Headquarters</Text>
-                            <Text style={styles.contactValue}>ArboDine Technologies</Text>
-                            <Text style={styles.contactNote}>Surat, Gujarat, India</Text>
+                            <Text style={styles.contactValue}>ARBORDY BUSINESS SOLUTIONS LLP</Text>
+                            <Text style={styles.contactNote}>Raghavendra Warehouse, Godown No 4, GAT Number 265, Kute Farm, Maher Sanstha Road, Manjri Khurd, Awalwadi, Pune - 412307, Maharashtra, India</Text>
                         </View>
                     </View>
                 </View>

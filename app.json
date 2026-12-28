@@ -32,7 +32,6 @@
     "android": {
       "jsEngine": "hermes",
       "displayName": "ArboDine: Order & Dine",
-      "usesCleartextTraffic": true,
       "adaptiveIcon": {
         "foregroundImage": "./assets/Main_Logo.png",
         "backgroundColor": "#FFFFFF"
@@ -52,14 +51,14 @@
       },
       "blockedPermissions": [
         "android.permission.READ_MEDIA_IMAGES",
-        "android.permission.READ_MEDIA_VIDEO"
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.RECORD_AUDIO"
       ],
       "package": "com.arbodine.app",
       "googleServicesFile": "./google-services.json",
       "label": "ArboDine: Order & Dine",
       "permissions": [
-        "android.permission.CAMERA",
-        "android.permission.RECORD_AUDIO"
+        "android.permission.CAMERA"
       ]
     },
     "extra": {
@@ -77,15 +76,15 @@
       [
         "expo-camera",
         {
-          "cameraPermission": "Allow ArboDine to access your camera to scan table QR codes."
+          "cameraPermission": "Allow ArboDine to access your camera to scan table QR codes.",
+          "recordAudioAndroid": false
         }
       ],
       [
         "expo-build-properties",
         {
           "android": {
-            "blockCheckForResources": true,
-            "usesCleartextTraffic": true
+            "blockCheckForResources": true
           }
         }
       ],

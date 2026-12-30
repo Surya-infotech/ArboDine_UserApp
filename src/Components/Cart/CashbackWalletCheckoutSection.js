@@ -120,7 +120,7 @@ const CashbackWalletCheckoutSection = ({
                 <View style={styles.webBox}>
                     <View style={styles.webBoxHead}>
                         <View style={styles.webHeadLabel}>
-                            <MaterialIcons name="account-balance-wallet" size={18} color="#102A43" />
+                            <MaterialIcons name="account-balance-wallet" size={18} color="#9B4948" />
                             <Text style={styles.webHeadTitle}>{getTranslation('cashback')}</Text>
                         </View>
                     </View>
@@ -282,7 +282,7 @@ const styles = StyleSheet.create({
     walletBreakdownLabel: {
         fontSize: 12.5,
         fontWeight: '600',
-        color: '#0B1E30',
+        color: '#743332',
     },
     walletBreakdownValue: {
         fontSize: 12.5,
@@ -351,8 +351,8 @@ const styles = StyleSheet.create({
         justifyContent: 'center',
     },
     webCheckboxChecked: {
-        borderColor: '#102A43',
-        backgroundColor: '#102A43',
+        borderColor: '#9B4948',
+        backgroundColor: '#9B4948',
     },
     webToggleText: {
         flex: 1,
@@ -379,7 +379,7 @@ const styles = StyleSheet.create({
         textAlign: 'left',
     },
     webAmountInputFocused: {
-        borderColor: '#102A43',
+        borderColor: '#9B4948',
     },
 });
 

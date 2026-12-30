@@ -327,7 +327,7 @@ const BranchDetails = () => {
                                     style={styles.membershipTouch}
                                 >
                                     <LinearGradient
-                                        colors={['#0B1E30', '#102A43']}
+                                        colors={['#743332', '#9B4948']}
                                         start={{ x: 0, y: 0 }}
                                         end={{ x: 1, y: 0 }}
                                         style={styles.membershipBanner}
@@ -559,20 +559,20 @@ const BranchDetails = () => {
                                                 styles.operatingStatusIconBox,
                                                 {
                                                     backgroundColor: operatingHoursEval.isOpen
-                                                        ? '#EEF3F8'
+                                                        ? '#F8EEEE'
                                                         : (operatingHoursEval.isAfterHours ? '#FEF3C7' : '#FEE2E2'),
                                                 },
                                             ]}>
                                                 <MaterialIcons
                                                     name={operatingHoursEval.isOpen ? "check-circle" : (operatingHoursEval.isAfterHours ? "nights-stay" : "cancel")}
                                                     size={20}
-                                                    color={operatingHoursEval.isOpen ? "#102A43" : (operatingHoursEval.isAfterHours ? "#D97706" : "#DC2626")}
+                                                    color={operatingHoursEval.isOpen ? "#9B4948" : (operatingHoursEval.isAfterHours ? "#D97706" : "#DC2626")}
                                                 />
                                             </View>
                                             <View style={styles.operatingStatusTextWrap}>
                                                 <Text style={[
                                                     styles.operatingStatusTitle,
-                                                    { color: operatingHoursEval.isOpen ? "#102A43" : (operatingHoursEval.isAfterHours ? "#D97706" : "#DC2626") }
+                                                    { color: operatingHoursEval.isOpen ? "#9B4948" : (operatingHoursEval.isAfterHours ? "#D97706" : "#DC2626") }
                                                 ]}>
                                                     {operatingHoursEval.isOpen
                                                         ? getTranslation('opennow')
@@ -1093,7 +1093,7 @@ const styles = StyleSheet.create({
         fontSize: theme.fontSizes.base,
     },
     membershipSub: {
-        color: '#D8E2EC',
+        color: '#EAD5D5',
         fontSize: theme.fontSizes.xs + 1,
         marginTop: 2,
     },
@@ -1200,7 +1200,7 @@ const styles = StyleSheet.create({
         borderRadius: theme.borderRadius.lg,
         padding: theme.spacing.md,
         borderWidth: 1,
-        borderColor: '#D8E2EC',
+        borderColor: '#EAD5D5',
         borderLeftWidth: 4,
         borderLeftColor: theme.colors.primary,
     },
@@ -1214,7 +1214,7 @@ const styles = StyleSheet.create({
         backgroundColor: '#FFFFFF',
         borderWidth: 1,
         borderStyle: 'dashed',
-        borderColor: '#102A43',
+        borderColor: '#9B4948',
         paddingHorizontal: 8,
         paddingVertical: 3,
         borderRadius: 6,
@@ -1222,7 +1222,7 @@ const styles = StyleSheet.create({
     promoCodeText: {
         fontSize: theme.fontSizes.sm,
         fontWeight: theme.fontWeights.extrabold,
-        color: '#0B1E30',
+        color: '#743332',
         letterSpacing: 0.5,
     },
     promoDiscountText: {
@@ -1244,7 +1244,7 @@ const styles = StyleSheet.create({
     promoMinOrderText: {
         fontSize: theme.fontSizes.xs,
         fontWeight: theme.fontWeights.semibold,
-        color: '#0B1E30',
+        color: '#743332',
         marginTop: 4,
     },
     galleryGrid: {
@@ -1482,7 +1482,7 @@ const styles = StyleSheet.create({
         backgroundColor: '#F7F5EF',
         borderRadius: theme.borderRadius.lg,
         borderWidth: 1,
-        borderColor: '#D8E2EC',
+        borderColor: '#EAD5D5',
     },
     dayContainer: {
         flexDirection: 'row',
@@ -1500,7 +1500,7 @@ const styles = StyleSheet.create({
         backgroundColor: theme.colors.primary,
     },
     dayDotToday: {
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
     },
     dayDotClosed: {
         backgroundColor: '#EF4444',
@@ -1511,7 +1511,7 @@ const styles = StyleSheet.create({
         color: theme.colors.textPrimary,
     },
     dayNameToday: {
-        color: '#0B1E30',
+        color: '#743332',
         fontWeight: theme.fontWeights.bold,
     },
     timeContainer: {
@@ -1536,7 +1536,7 @@ const styles = StyleSheet.create({
         fontWeight: theme.fontWeights.semibold,
     },
     timeTextToday: {
-        color: '#0B1E30',
+        color: '#743332',
         fontWeight: theme.fontWeights.bold,
     },
     closedPill: {
@@ -1592,7 +1592,7 @@ const styles = StyleSheet.create({
     },
     statusBadgeOpen: {
         backgroundColor: '#F7F5EF',
-        borderColor: '#D8E2EC',
+        borderColor: '#EAD5D5',
     },
     statusBadgeAfterHours: {
         backgroundColor: '#FFFBEB',

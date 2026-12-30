@@ -216,7 +216,7 @@ const GiftCardCheckoutSection = ({
                 <View style={styles.webBox}>
                     <View style={styles.webBoxHead}>
                         <View style={styles.webHeadLabel}>
-                            <MaterialIcons name="card-giftcard" size={18} color="#102A43" />
+                            <MaterialIcons name="card-giftcard" size={18} color="#9B4948" />
                             <Text style={styles.webHeadTitle}>{getTranslation('giftcards')}</Text>
                         </View>
                     </View>
@@ -534,16 +534,16 @@ const styles = StyleSheet.create({
         fontFamily: 'monospace',
         fontWeight: '700',
         fontSize: 12.5,
-        color: '#0B1E30',
+        color: '#743332',
     },
     appliedBalanceText: {
         fontSize: 12,
-        color: '#0B1E30',
+        color: '#743332',
         fontWeight: '500',
     },
     appliedBalanceVal: {
         fontWeight: '700',
-        color: '#0B1E30',
+        color: '#743332',
     },
     appliedInputRow: {
         flexDirection: 'row',
@@ -552,12 +552,12 @@ const styles = StyleSheet.create({
         gap: 12,
         paddingTop: 8,
         borderTopWidth: 1,
-        borderTopColor: '#D8E2EC',
+        borderTopColor: '#EAD5D5',
     },
     appliedInputLabel: {
         fontSize: 13,
         fontWeight: '600',
-        color: '#0B1E30',
+        color: '#743332',
     },
     amountInputWrap: {
         flex: 1,
@@ -638,16 +638,16 @@ const styles = StyleSheet.create({
         paddingHorizontal: 11,
         borderRadius: 999,
         borderWidth: 1,
-        borderColor: '#102A43',
+        borderColor: '#9B4948',
         backgroundColor: '#FFFFFF',
     },
     webSavedChipActive: {
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
     },
     webSavedChipText: {
         fontSize: 12,
         fontWeight: '700',
-        color: '#102A43',
+        color: '#9B4948',
     },
     webAppliedItem: {
         flexDirection: 'row',
@@ -672,12 +672,12 @@ const styles = StyleSheet.create({
     webAppliedCode: {
         fontSize: 12.8,
         fontWeight: '800',
-        color: '#0B1E30',
+        color: '#743332',
     },
     webAppliedAvail: {
         fontSize: 12.5,
         fontWeight: '600',
-        color: '#0B1E30',
+        color: '#743332',
     },
     webAppliedActions: {
         flexDirection: 'row',
@@ -700,7 +700,7 @@ const styles = StyleSheet.create({
         textAlign: 'left',
     },
     webAmountInputFocused: {
-        borderColor: '#102A43',
+        borderColor: '#9B4948',
     },
     webRemoveBtn: {
         width: 34,

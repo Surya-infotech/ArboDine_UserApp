@@ -329,7 +329,7 @@ const styles = StyleSheet.create({
     weightBadge: {
         backgroundColor: '#F7F5EF',
         borderWidth: 1,
-        borderColor: '#D8E2EC',
+        borderColor: '#EAD5D5',
         paddingHorizontal: 6,
         paddingVertical: 2,
         borderRadius: 999,
@@ -337,7 +337,7 @@ const styles = StyleSheet.create({
     weightBadgeText: {
         fontSize: 10,
         fontWeight: '700',
-        color: '#102A43',
+        color: '#9B4948',
     },
     priceBadge: {
         backgroundColor: '#F7F5EF',
@@ -427,7 +427,7 @@ const styles = StyleSheet.create({
         elevation: 5,
     },
     vegBadge: {
-        borderColor: '#102A43',
+        borderColor: '#9B4948',
     },
     nonVegBadge: {
         borderColor: '#C62828',
@@ -438,7 +438,7 @@ const styles = StyleSheet.create({
         borderRadius: 5,
     },
     vegDot: {
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
     },
     nonVegDot: {
         backgroundColor: '#C62828',
@@ -458,7 +458,7 @@ const styles = StyleSheet.create({
         elevation: 4,
     },
     badgeSuccess: {
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
     },
     badgeWarning: {
         backgroundColor: '#d97706',

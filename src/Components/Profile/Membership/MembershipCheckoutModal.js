@@ -330,7 +330,7 @@ const MembershipCheckoutModal = ({
 
             {isQueueMode && activeMembership?.endDate ? (
               <View style={[styles.checkoutQueueNotice, styles.checkoutQueueNoticeTeal]}>
-                <MaterialIcons name="schedule" size={16} color="#0B1E30" />
+                <MaterialIcons name="schedule" size={16} color="#743332" />
                 <Text style={styles.checkoutQueueNoticeTealText}>
                   {getTranslation('queuedmembershipnotice', {
                     date: formatMembershipDateValue(activeMembership.endDate, activeMembership.endDateFormatted),
@@ -345,7 +345,7 @@ const MembershipCheckoutModal = ({
 
             {isRenewMode && checkoutPlan ? (
               <View style={[styles.checkoutQueueNotice, styles.checkoutQueueNoticeGreen]}>
-                <MaterialIcons name="autorenew" size={16} color="#102A43" />
+                <MaterialIcons name="autorenew" size={16} color="#9B4948" />
                 <Text style={styles.checkoutQueueNoticeGreenText}>
                   {getTranslation('earlyrenewalnotice', {
                     days: computePlanDurationDays(checkoutPlan),
@@ -383,7 +383,7 @@ const MembershipCheckoutModal = ({
                       <Text style={styles.gwTitle}>{gwKey ? getTranslation(gwKey) : ''}</Text>
                       <Text style={styles.gwSubtitle}>{getTranslation(subtitleKey)}</Text>
                     </View>
-                    {selected && <MaterialIcons name="check-circle" size={20} color="#102A43" />}
+                    {selected && <MaterialIcons name="check-circle" size={20} color="#9B4948" />}
                   </TouchableOpacity>
                 );
               })}
@@ -396,7 +396,7 @@ const MembershipCheckoutModal = ({
               activeOpacity={0.85}
             >
               <LinearGradient
-                colors={isQueueMode ? ['#0B1E30', '#102A43'] : ['#102A43', '#0B1E30']}
+                colors={isQueueMode ? ['#743332', '#9B4948'] : ['#9B4948', '#743332']}
                 start={{ x: 0, y: 0 }}
                 end={{ x: 1, y: 0 }}
                 style={styles.ctaBtn}
@@ -415,7 +415,7 @@ const MembershipCheckoutModal = ({
               <MaterialIcons name="close" size={20} color="#0F172A" />
             </TouchableOpacity>
             <View style={styles.wvTitleWrap}>
-              <MaterialIcons name="lock" size={16} color="#102A43" />
+              <MaterialIcons name="lock" size={16} color="#9B4948" />
               <Text style={styles.wvHeaderTitle}>{getTranslation('membershippayment')}</Text>
             </View>
             <View style={styles.wvHeaderSpacer} />
@@ -543,7 +543,7 @@ const styles = StyleSheet.create({
   breakdownTotalText: {
     fontSize: 15.5,
     fontWeight: '800',
-    color: '#102A43',
+    color: '#9B4948',
   },
   checkoutQueueNotice: {
     flexDirection: 'row',
@@ -555,23 +555,23 @@ const styles = StyleSheet.create({
   },
   checkoutQueueNoticeTeal: {
     backgroundColor: '#F7F5EF',
-    borderColor: '#D8E2EC',
+    borderColor: '#EAD5D5',
   },
   checkoutQueueNoticeTealText: {
     flex: 1,
     fontSize: 12.5,
-    color: '#0B1E30',
+    color: '#743332',
     fontWeight: '600',
     lineHeight: 18,
   },
   checkoutQueueNoticeGreen: {
     backgroundColor: '#F7F5EF',
-    borderColor: '#D8E2EC',
+    borderColor: '#EAD5D5',
   },
   checkoutQueueNoticeGreenText: {
     flex: 1,
     fontSize: 12.5,
-    color: '#0B1E30',
+    color: '#743332',
     fontWeight: '600',
     lineHeight: 18,
   },
@@ -589,7 +589,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#FFFFFF',
   },
   gwRowSelected: {
-    borderColor: '#102A43',
+    borderColor: '#9B4948',
     backgroundColor: '#F7F5EF',
   },
   gwIconBadge: {

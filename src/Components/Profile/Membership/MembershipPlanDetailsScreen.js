@@ -67,7 +67,7 @@ const MembershipPlanDetailsScreen = () => {
     return (
       <SafeAreaView style={styles.container} edges={['bottom']}>
         <View style={styles.missingWrap}>
-          <MaterialIcons name="card-membership" size={44} color="#102A43" />
+          <MaterialIcons name="card-membership" size={44} color="#9B4948" />
           <Text style={styles.missingText}>{getTranslation('nomembershipplansfound')}</Text>
           <TouchableOpacity style={styles.missingBtn} onPress={() => navigation.goBack()} activeOpacity={0.85}>
             <Text style={styles.missingBtnText}>{getTranslation('goback')}</Text>
@@ -140,7 +140,7 @@ const MembershipPlanDetailsScreen = () => {
   return (
     <SafeAreaView style={styles.container} edges={['bottom']}>
       <LinearGradient
-        colors={[accentColor, '#102A43']}
+        colors={[accentColor, '#9B4948']}
         start={{ x: 0, y: 0 }}
         end={{ x: 1, y: 0 }}
         style={styles.topAccentBar}
@@ -223,7 +223,7 @@ const MembershipPlanDetailsScreen = () => {
               {allPerks.map((perk) => (
                 <View key={perk.key} style={styles.perkItemRow}>
                   <View style={styles.perkCheckCircle}>
-                    <MaterialIcons name="check" size={13} color="#102A43" />
+                    <MaterialIcons name="check" size={13} color="#9B4948" />
                   </View>
                   <Text style={styles.perkItemText}>{perk.text}</Text>
                 </View>
@@ -299,7 +299,7 @@ const MembershipPlanDetailsScreen = () => {
               </View>
             ) : (
               <LinearGradient
-                colors={actionState.mode === 'queue' ? ['#0B1E30', '#102A43'] : ['#102A43', '#0B1E30']}
+                colors={actionState.mode === 'queue' ? ['#743332', '#9B4948'] : ['#9B4948', '#743332']}
                 start={{ x: 0, y: 0 }}
                 end={{ x: 1, y: 0 }}
                 style={styles.ctaBtn}
@@ -386,7 +386,7 @@ const styles = StyleSheet.create({
     color: '#475569',
   },
   planCurrentChip: {
-    backgroundColor: '#EEF3F8',
+    backgroundColor: '#F8EEEE',
     paddingHorizontal: 10,
     paddingVertical: 5,
     borderRadius: 999,
@@ -394,10 +394,10 @@ const styles = StyleSheet.create({
   planCurrentChipText: {
     fontSize: 11.5,
     fontWeight: '700',
-    color: '#0B1E30',
+    color: '#743332',
   },
   planQueuedChip: {
-    backgroundColor: '#D8E2EC',
+    backgroundColor: '#EAD5D5',
     paddingHorizontal: 10,
     paddingVertical: 5,
     borderRadius: 999,
@@ -405,7 +405,7 @@ const styles = StyleSheet.create({
   planQueuedChipText: {
     fontSize: 11.5,
     fontWeight: '700',
-    color: '#0B1E30',
+    color: '#743332',
   },
   heroCard: {
     backgroundColor: '#F8FAFC',
@@ -442,7 +442,7 @@ const styles = StyleSheet.create({
   priceText: {
     fontSize: 28,
     fontWeight: '800',
-    color: '#102A43',
+    color: '#9B4948',
   },
   planCycle: {
     fontSize: 14,
@@ -495,7 +495,7 @@ const styles = StyleSheet.create({
     borderRadius: 999,
   },
   specBadgeAllowed: {
-    backgroundColor: '#EEF3F8',
+    backgroundColor: '#F8EEEE',
   },
   specBadgeRestricted: {
     backgroundColor: '#FFF7ED',
@@ -505,7 +505,7 @@ const styles = StyleSheet.create({
     fontWeight: '700',
   },
   specBadgeTextAllowed: {
-    color: '#0B1E30',
+    color: '#743332',
   },
   specBadgeTextRestricted: {
     color: '#C2410C',
@@ -537,7 +537,7 @@ const styles = StyleSheet.create({
     width: 21,
     height: 21,
     borderRadius: 11,
-    backgroundColor: '#EEF3F8',
+    backgroundColor: '#F8EEEE',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -556,7 +556,7 @@ const styles = StyleSheet.create({
   allowancePill: {
     backgroundColor: '#F7F5EF',
     borderWidth: 1,
-    borderColor: '#D8E2EC',
+    borderColor: '#EAD5D5',
     borderRadius: 10,
     paddingHorizontal: 11,
     paddingVertical: 6,
@@ -564,7 +564,7 @@ const styles = StyleSheet.create({
   allowancePillText: {
     fontSize: 12.5,
     fontWeight: '700',
-    color: '#0B1E30',
+    color: '#743332',
   },
   birthdayBox: {
     flexDirection: 'row',
@@ -671,7 +671,7 @@ const styles = StyleSheet.create({
     textAlign: 'center',
   },
   missingBtn: {
-    backgroundColor: '#102A43',
+    backgroundColor: '#9B4948',
     borderRadius: 10,
     paddingHorizontal: 20,
     paddingVertical: 10,

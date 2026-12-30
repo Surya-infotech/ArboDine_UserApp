@@ -1192,7 +1192,7 @@ const OrderPayBillModal = ({ visible, onClose, order, onSettled, onRequireSignIn
                                                 <Text style={[styles.methodText, isSelected && styles.methodTextSelected]} numberOfLines={1}>
                                                     {gwKey ? getTranslation(gwKey) : ''}
                                                 </Text>
-                                                {isSelected && <MaterialIcons name="check-circle" size={18} color="#102A43" />}
+                                                {isSelected && <MaterialIcons name="check-circle" size={18} color="#9B4948" />}
                                             </TouchableOpacity>
                                         );
                                     })}
@@ -1204,12 +1204,12 @@ const OrderPayBillModal = ({ visible, onClose, order, onSettled, onRequireSignIn
                                         activeOpacity={0.85}
                                     >
                                         <View style={styles.methodIconWrap}>
-                                            <MaterialIcons name="payments" size={18} color={selectedRemainingMethod === 'Cash' ? '#102A43' : '#64748B'} />
+                                            <MaterialIcons name="payments" size={18} color={selectedRemainingMethod === 'Cash' ? '#9B4948' : '#64748B'} />
                                         </View>
                                         <Text style={[styles.methodText, selectedRemainingMethod === 'Cash' && styles.methodTextSelected]} numberOfLines={1}>
                                             {getTranslation('payatcounter')}
                                         </Text>
-                                        {selectedRemainingMethod === 'Cash' && <MaterialIcons name="check-circle" size={18} color="#102A43" />}
+                                        {selectedRemainingMethod === 'Cash' && <MaterialIcons name="check-circle" size={18} color="#9B4948" />}
                                     </TouchableOpacity>
                                 </View>
                             </View>
@@ -1381,7 +1381,7 @@ const styles = StyleSheet.create({
         lineHeight: 17,
     },
     sessionSignInBtn: {
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
         paddingHorizontal: 12,
         paddingVertical: 7,
         borderRadius: 8,
@@ -1403,8 +1403,8 @@ const styles = StyleSheet.create({
     sumLabelWithBadge: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 6, flex: 1 },
     rateBadgePill: { backgroundColor: '#F1F5F9', borderRadius: 6, paddingHorizontal: 6, paddingVertical: 2 },
     rateBadgeText: { fontSize: 11.5, fontWeight: '600', color: '#64748B' },
-    discountBadgePill: { backgroundColor: '#EEF3F8' },
-    discountBadgeText: { color: '#102A43' },
+    discountBadgePill: { backgroundColor: '#F8EEEE' },
+    discountBadgeText: { color: '#9B4948' },
     loyaltyBadgePill: { backgroundColor: '#FEF3C7' },
     loyaltyBadgeText: { color: '#B45309' },
     subtotalRow: { paddingBottom: 6, borderBottomWidth: 1, borderBottomColor: '#E2E8F0' },
@@ -1415,8 +1415,8 @@ const styles = StyleSheet.create({
     subtotalStepValue: { fontSize: 13, fontWeight: '700', color: '#334155' },
     summaryLabel: { fontSize: 13.5, color: '#475569' },
     summaryValue: { fontSize: 13.5, fontWeight: '600', color: '#0F172A' },
-    discountLabel: { fontSize: 13.5, color: '#0B1E30', fontWeight: '600' },
-    discountValue: { fontSize: 13.5, color: '#0B1E30', fontWeight: '700' },
+    discountLabel: { fontSize: 13.5, color: '#743332', fontWeight: '600' },
+    discountValue: { fontSize: 13.5, color: '#743332', fontWeight: '700' },
     loyaltyLabel: { fontSize: 13.5, color: '#D97706', fontWeight: '700' },
     loyaltyValue: { fontSize: 13.5, color: '#D97706', fontWeight: '700' },
     roundoffLabel: { fontSize: 13.5, color: '#64748B' },
@@ -1456,8 +1456,8 @@ const styles = StyleSheet.create({
     totalLabel: { fontSize: 14.5, fontWeight: '700', color: '#0F172A' },
     totalValue: { fontSize: 15, fontWeight: '800', color: '#0F172A' },
     remainingRow: { borderTopWidth: 1, borderTopColor: '#CBD5E1', paddingTop: 8, marginTop: 2 },
-    remainingLabel: { fontSize: 15.5, fontWeight: '800', color: '#102A43' },
-    remainingValue: { fontSize: 16.5, fontWeight: '800', color: '#102A43' },
+    remainingLabel: { fontSize: 15.5, fontWeight: '800', color: '#9B4948' },
+    remainingValue: { fontSize: 16.5, fontWeight: '800', color: '#9B4948' },
     methodSection: { gap: 8, marginTop: 2 },
     methodTitle: { fontSize: 14, fontWeight: '700', color: '#0F172A' },
     gatewayGrid: {
@@ -1478,7 +1478,7 @@ const styles = StyleSheet.create({
         borderColor: '#E2E8F0',
         gap: 8,
     },
-    methodCardSelected: { borderColor: '#102A43', backgroundColor: '#F7F5EF' },
+    methodCardSelected: { borderColor: '#9B4948', backgroundColor: '#F7F5EF' },
     methodIconWrap: {
         width: 28,
         height: 28,
@@ -1491,7 +1491,7 @@ const styles = StyleSheet.create({
     },
     gatewayImg: { width: 18, height: 18 },
     methodText: { flex: 1, fontSize: 13.5, fontWeight: '700', color: '#1E293B' },
-    methodTextSelected: { color: '#102A43' },
+    methodTextSelected: { color: '#9B4948' },
     footer: {
         flexDirection: 'row',
         alignItems: 'center',
@@ -1519,7 +1519,7 @@ const styles = StyleSheet.create({
         fontWeight: '700',
     },
     payBtn: {
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
         borderRadius: 10,
         paddingHorizontal: 18,
         paddingVertical: 11,

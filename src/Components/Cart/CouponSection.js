@@ -343,7 +343,7 @@ const CouponSection = ({
                                                         <Text style={styles.codeChipText}>{item.couponcode}</Text>
                                                     </View>
                                                     {String(item.eligibility || '').toLowerCase() === 'members_only' && (
-                                                        <View style={[styles.codeChip, { backgroundColor: '#102A43' }]}>
+                                                        <View style={[styles.codeChip, { backgroundColor: '#9B4948' }]}>
                                                             <Text style={[styles.codeChipText, { color: '#FFFFFF', fontSize: 10 }]}>{getTranslation('membersonly')}</Text>
                                                         </View>
                                                     )}
@@ -512,7 +512,7 @@ const styles = StyleSheet.create({
         marginTop: 6,
         fontSize: theme.fontSizes.xs,
         fontWeight: theme.fontWeights.semibold,
-        color: '#102A43',
+        color: '#9B4948',
     },
     blockedNoteText: {
         marginTop: 6,
@@ -565,7 +565,7 @@ const styles = StyleSheet.create({
         width: 34,
         height: 34,
         borderRadius: theme.borderRadius.md,
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
         justifyContent: 'center',
         alignItems: 'center',
     },
@@ -581,11 +581,11 @@ const styles = StyleSheet.create({
     appliedCode: {
         fontSize: theme.fontSizes.base,
         fontWeight: theme.fontWeights.extrabold,
-        color: '#0B1E30',
+        color: '#743332',
         letterSpacing: 0.4,
     },
     appliedBadge: {
-        backgroundColor: '#EEF3F8',
+        backgroundColor: '#F8EEEE',
         paddingHorizontal: 6,
         paddingVertical: 2,
         borderRadius: 6,
@@ -593,11 +593,11 @@ const styles = StyleSheet.create({
     appliedBadgeText: {
         fontSize: theme.fontSizes.xs,
         fontWeight: theme.fontWeights.bold,
-        color: '#0B1E30',
+        color: '#743332',
     },
     appliedSavings: {
         fontSize: theme.fontSizes.sm,
-        color: '#0B1E30',
+        color: '#743332',
         fontWeight: theme.fontWeights.semibold,
         marginTop: 2,
     },
@@ -698,10 +698,10 @@ const styles = StyleSheet.create({
         flex: 1,
     },
     codeChip: {
-        backgroundColor: '#EEF3F8',
+        backgroundColor: '#F8EEEE',
         borderWidth: 1,
         borderStyle: 'dashed',
-        borderColor: '#102A43',
+        borderColor: '#9B4948',
         borderRadius: 6,
         paddingHorizontal: 8,
         paddingVertical: 3,
@@ -709,7 +709,7 @@ const styles = StyleSheet.create({
     codeChipText: {
         fontSize: theme.fontSizes.sm,
         fontWeight: theme.fontWeights.extrabold,
-        color: '#0B1E30',
+        color: '#743332',
         letterSpacing: 0.5,
     },
     discountBadgeText: {

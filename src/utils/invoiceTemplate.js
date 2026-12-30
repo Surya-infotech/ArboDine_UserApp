@@ -205,7 +205,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
         }
         .header { 
             text-align: center; 
-            border-bottom: 2px solid #102A43; 
+            border-bottom: 2px solid #9B4948; 
             padding-bottom: 10px; 
             margin-bottom: 15px;
             background-color: white;
@@ -227,7 +227,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             margin: 0 95px;
         }
         .header h1 {
-            color: #102A43;
+            color: #9B4948;
             margin: 0 0 5px 0;
             font-size: 20px;
         }
@@ -257,7 +257,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             min-width: 0;
         }
         .info-card h3 {
-            color: #102A43;
+            color: #9B4948;
             border-bottom: 1px solid #eee;
             padding-bottom: 5px;
             margin: 0 0 10px 0;
@@ -284,7 +284,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             margin-left: 5px;
         }
         .status-badge {
-            background-color: #102A43;
+            background-color: #9B4948;
             color: white;
             padding: 2px 6px;
             border-radius: 8px;
@@ -297,7 +297,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             color: white;
         }
         .status-paid {
-            background-color: #102A43;
+            background-color: #9B4948;
             color: white;
         }
         .status-refunded {
@@ -327,7 +327,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             text-align: right !important;
         }
         .items-table th { 
-            background-color: #102A43; 
+            background-color: #9B4948; 
             color: white;
             font-weight: bold;
             font-size: 11px;
@@ -349,7 +349,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             box-shadow: 0 1px 3px rgba(0,0,0,0.1);
         }
         .summary h3 {
-            color: #102A43;
+            color: #9B4948;
             border-bottom: 1px solid #eee;
             padding-bottom: 5px;
             margin: 0 0 10px 0;
@@ -365,10 +365,10 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
         .total-row { 
             font-weight: bold; 
             font-size: 14px; 
-            border-top: 2px solid #102A43; 
+            border-top: 2px solid #9B4948; 
             padding-top: 8px;
             margin-top: 8px;
-            color: #102A43;
+            color: #9B4948;
         }
         .cancelled-section-title {
             color: #dc2626;
@@ -467,7 +467,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             font-weight: bold;
             font-size: 13px;
             color: #1e293b;
-            border-top: 2px solid #102A43;
+            border-top: 2px solid #9B4948;
             padding-top: 6px;
             margin-top: 6px;
         }
@@ -550,7 +550,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
                 </div>
                 ${tableDetailsHTML ? `
                 <div style="margin-top: 8px; padding-top: 8px; border-top: 1px solid #eee;">
-                    <div class="info-item" style="margin-bottom: 6px;"><span class="info-label" style="font-weight: bold; color: #102A43;">${getTranslation("tabledetails")}</span></div>
+                    <div class="info-item" style="margin-bottom: 6px;"><span class="info-label" style="font-weight: bold; color: #9B4948;">${getTranslation("tabledetails")}</span></div>
                     ${tableDetailsHTML}
                 </div>
                 ` : ''}
@@ -581,7 +581,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
         </div>
     </div>
 
-    <h3 style="color: #102A43; margin: 0 0 10px 0; font-size: 14px;">${getTranslation("itemordered")}</h3>
+    <h3 style="color: #9B4948; margin: 0 0 10px 0; font-size: 14px;">${getTranslation("itemordered")}</h3>
     <table class="items-table">
         <thead>
             <tr>
@@ -639,9 +639,9 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             if (bundleItems.length > 0) {
                 const includedItemsLabel = getTranslation("includeditems");
                 bundleItemsHtml = `
-                    <div style="margin-top: 6px; padding: 6px 8px; background-color: #F7F5EF; border: 1px solid #EEF3F8; border-radius: 6px;">
-                        <div style="font-size: 9px; font-weight: bold; color: #0B1E30; text-transform: uppercase; margin-bottom: 4px; display: flex; align-items: center; gap: 4px;">
-                            <span style="display: inline-block; width: 5px; height: 5px; border-radius: 50%; background-color: #102A43; margin-right: 4px;"></span>
+                    <div style="margin-top: 6px; padding: 6px 8px; background-color: #F7F5EF; border: 1px solid #F8EEEE; border-radius: 6px;">
+                        <div style="font-size: 9px; font-weight: bold; color: #743332; text-transform: uppercase; margin-bottom: 4px; display: flex; align-items: center; gap: 4px;">
+                            <span style="display: inline-block; width: 5px; height: 5px; border-radius: 50%; background-color: #9B4948; margin-right: 4px;"></span>
                             ${includedItemsLabel} (${bundleItems.length})
                         </div>
                         <div style="display: flex; flex-direction: column; gap: 3px;">
@@ -649,7 +649,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
                     const isUnlim = Boolean(bi.isunlimited ?? bi.isUnlimited ?? (String(bundletype || '').toLowerCase() === 'unlimited'));
                     const badgeHtml = isUnlim
                         ? '<span style="background-color: #FEF3C7; color: #D97706; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 11px; line-height: 1;">&infin;</span>'
-                        : `<span style="background-color: #EEF3F8; color: #102A43; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 9px;">${bi.qty || bi.quantity || 1}x</span>`;
+                        : `<span style="background-color: #F8EEEE; color: #9B4948; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 9px;">${bi.qty || bi.quantity || 1}x</span>`;
                     return `
                                     <div style="display: flex; align-items: center; gap: 5px; font-size: 10px; color: #374151; background: #ffffff; border: 1px solid #E5E7EB; border-radius: 4px; padding: 2px 6px;">
                                         ${badgeHtml}
@@ -746,9 +746,9 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             if (bundleItems.length > 0) {
                 const includedItemsLabel = getTranslation("includeditems");
                 bundleItemsHtml = `
-                    <div style="margin-top: 6px; padding: 6px 8px; background-color: #F7F5EF; border: 1px solid #EEF3F8; border-radius: 6px;">
-                        <div style="font-size: 9px; font-weight: bold; color: #0B1E30; text-transform: uppercase; margin-bottom: 4px; display: flex; align-items: center; gap: 4px;">
-                            <span style="display: inline-block; width: 5px; height: 5px; border-radius: 50%; background-color: #102A43; margin-right: 4px;"></span>
+                    <div style="margin-top: 6px; padding: 6px 8px; background-color: #F7F5EF; border: 1px solid #F8EEEE; border-radius: 6px;">
+                        <div style="font-size: 9px; font-weight: bold; color: #743332; text-transform: uppercase; margin-bottom: 4px; display: flex; align-items: center; gap: 4px;">
+                            <span style="display: inline-block; width: 5px; height: 5px; border-radius: 50%; background-color: #9B4948; margin-right: 4px;"></span>
                             ${includedItemsLabel} (${bundleItems.length})
                         </div>
                         <div style="display: flex; flex-direction: column; gap: 3px;">
@@ -756,7 +756,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
                     const isUnlim = Boolean(bi.isunlimited ?? bi.isUnlimited ?? (String(bundletype || '').toLowerCase() === 'unlimited'));
                     const badgeHtml = isUnlim
                         ? '<span style="background-color: #FEF3C7; color: #D97706; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 11px; line-height: 1;">&infin;</span>'
-                        : `<span style="background-color: #EEF3F8; color: #102A43; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 9px;">${bi.qty || bi.quantity || 1}x</span>`;
+                        : `<span style="background-color: #F8EEEE; color: #9B4948; font-weight: bold; padding: 0 4px; border-radius: 3px; font-size: 9px;">${bi.qty || bi.quantity || 1}x</span>`;
                     return `
                                     <div style="display: flex; align-items: center; gap: 5px; font-size: 10px; color: #374151; background: #ffffff; border: 1px solid #E5E7EB; border-radius: 4px; padding: 2px 6px;">
                                         ${badgeHtml}
@@ -845,7 +845,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
     const showMembershipRow = memberDiscountVal > 0;
     if (showMembershipRow) {
         pdfContent += `
-        <div class="summary-row" style="color: #102A43; font-weight: 600;">
+        <div class="summary-row" style="color: #9B4948; font-weight: 600;">
             <span>${getTranslation("membership")}${memberCodeLabel}</span>
             <span>- ${formatPrice(memberDiscountVal)}</span>
         </div>`;
@@ -879,7 +879,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
             ? ` (${orderData.coupon.couponcode}${couponPctSuffix})`
             : '';
         pdfContent += `
-        <div class="summary-row" style="color: #1D4268; font-weight: 600;">
+        <div class="summary-row" style="color: #B55F5E; font-weight: 600;">
             <span>${getTranslation("discount")}${codeLabel}</span>
             <span>- ${formatPrice(couponDiscountAmt)}</span>
         </div>`;
@@ -1045,7 +1045,7 @@ export const generateInvoiceHTML = async (orderData, dateFormat, timeFormat, tim
     }
     if (cbEarnedInv > 0) {
         pdfContent += `
-        <div class="summary-row" style="color: #0B1E30; font-weight: 700;">
+        <div class="summary-row" style="color: #743332; font-weight: 700;">
             <span>${getTranslation("cashbackearned")}</span>
             <span>+${formatPrice(cbEarnedInv)} (${getTranslation("addedtowallet")})</span>
         </div>`;

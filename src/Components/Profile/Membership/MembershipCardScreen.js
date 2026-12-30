@@ -231,8 +231,8 @@ const MembershipCardScreen = () => {
           <RefreshControl
             refreshing={refreshing}
             onRefresh={() => loadDetails(true)}
-            tintColor="#102A43"
-            colors={['#102A43', theme.colors.primary]}
+            tintColor="#9B4948"
+            colors={['#9B4948', theme.colors.primary]}
             progressBackgroundColor="#ffffff"
           />
         }
@@ -272,7 +272,7 @@ const MembershipCardScreen = () => {
 
                 {scheduledMembership ? (
                   <View style={styles.statusBannerQueuedRow}>
-                    <MaterialIcons name="schedule" size={14} color="#0B1E30" style={styles.scheduleIcon} />
+                    <MaterialIcons name="schedule" size={14} color="#743332" style={styles.scheduleIcon} />
                     <Text style={styles.statusBannerQueuedText}>
                       {getTranslation('queuednext')}:{' '}
                       <Text style={styles.statusBannerQueuedBold}>
@@ -298,7 +298,7 @@ const MembershipCardScreen = () => {
             <View style={styles.statusBannerFooter}>
               {(activeMembership?.memberCode || scheduledMembership?.memberCode) ? (
                 <View style={styles.statusBannerCodeChip}>
-                  <MaterialIcons name="qr-code-2" size={14} color="#102A43" />
+                  <MaterialIcons name="qr-code-2" size={14} color="#9B4948" />
                   <Text style={styles.statusBannerCodeText}>
                     {activeMembership?.memberCode || scheduledMembership?.memberCode}
                   </Text>
@@ -313,7 +313,7 @@ const MembershipCardScreen = () => {
                 activeOpacity={0.8}
               >
                 <Text style={styles.viewPassBtnText}>{getTranslation('viewpass')}</Text>
-                <MaterialIcons name="arrow-forward" size={15} color="#0B1E30" />
+                <MaterialIcons name="arrow-forward" size={15} color="#743332" />
               </TouchableOpacity>
             </View>
           </LinearGradient>
@@ -326,7 +326,7 @@ const MembershipCardScreen = () => {
               <MaterialIcons
                 name={loadError ? 'error-outline' : 'card-membership'}
                 size={44}
-                color="#102A43"
+                color="#9B4948"
               />
             </View>
             <Text style={styles.emptyTitle}>
@@ -351,7 +351,7 @@ const MembershipCardScreen = () => {
               activeOpacity={0.85}
             >
               <LinearGradient
-                colors={['#102A43', '#0B1E30']}
+                colors={['#9B4948', '#743332']}
                 start={{ x: 0, y: 0 }}
                 end={{ x: 1, y: 0 }}
                 style={styles.emptyAddBtn}
@@ -402,7 +402,7 @@ const MembershipCardScreen = () => {
                 ]}
               >
                 <LinearGradient
-                  colors={[accentColor, '#102A43']}
+                  colors={[accentColor, '#9B4948']}
                   start={{ x: 0, y: 0 }}
                   end={{ x: 1, y: 0 }}
                   style={styles.planAccentBar}
@@ -456,14 +456,14 @@ const MembershipCardScreen = () => {
                   <View style={styles.planSpecsCard}>
                     <View style={styles.planSpecRow}>
                       <View style={styles.planSpecLabelRow}>
-                        <MaterialIcons name="schedule" size={16} color="#102A43" />
+                        <MaterialIcons name="schedule" size={16} color="#9B4948" />
                         <Text style={styles.planSpecLabel}>{getTranslation('validity')}</Text>
                       </View>
                       <Text style={styles.planSpecValue}>{durationText}</Text>
                     </View>
                     <View style={styles.planSpecRow}>
                       <View style={styles.planSpecLabelRow}>
-                        <MaterialIcons name="storefront" size={16} color="#102A43" />
+                        <MaterialIcons name="storefront" size={16} color="#9B4948" />
                         <Text style={styles.planSpecLabel}>{getTranslation('branches')}</Text>
                       </View>
                       <Text style={styles.planSpecValue} numberOfLines={1}>
@@ -472,7 +472,7 @@ const MembershipCardScreen = () => {
                     </View>
                     <View style={[styles.planSpecRow, styles.planSpecRowLast]}>
                       <View style={styles.planSpecLabelRow}>
-                        <MaterialIcons name="local-offer" size={16} color="#102A43" />
+                        <MaterialIcons name="local-offer" size={16} color="#9B4948" />
                         <Text style={styles.planSpecLabel}>{getTranslation('promocoupons')}</Text>
                       </View>
                       <View style={[styles.specBadge, allowStacking ? styles.specBadgeAllowed : styles.specBadgeRestricted]}>
@@ -493,7 +493,7 @@ const MembershipCardScreen = () => {
                       {visiblePerks.map((perk) => (
                         <View key={perk.key} style={styles.perkItemRow}>
                           <View style={styles.perkCheckCircle}>
-                            <MaterialIcons name="check" size={13} color="#102A43" />
+                            <MaterialIcons name="check" size={13} color="#9B4948" />
                           </View>
                           <Text style={styles.perkItemText}>{perk.text}</Text>
                         </View>
@@ -525,7 +525,7 @@ const MembershipCardScreen = () => {
                           ? getTranslation('viewfulldetailsmore', { count: hiddenPerksCount })
                           : getTranslation('viewfulldetails')}
                       </Text>
-                      <MaterialIcons name="arrow-forward" size={15} color="#102A43" />
+                      <MaterialIcons name="arrow-forward" size={15} color="#9B4948" />
                     </TouchableOpacity>
 
                     {canJoinPaid ? (
@@ -541,7 +541,7 @@ const MembershipCardScreen = () => {
                           </View>
                         ) : (
                           <LinearGradient
-                            colors={actionState.mode === 'queue' ? ['#0B1E30', '#102A43'] : ['#102A43', '#0B1E30']}
+                            colors={actionState.mode === 'queue' ? ['#743332', '#9B4948'] : ['#9B4948', '#743332']}
                             start={{ x: 0, y: 0 }}
                             end={{ x: 1, y: 0 }}
                             style={styles.ctaBtn}
@@ -621,8 +621,8 @@ const styles = StyleSheet.create({
     elevation: 3,
   },
   planCardCurrent: {
-    borderColor: '#102A43',
-    shadowColor: '#102A43',
+    borderColor: '#9B4948',
+    shadowColor: '#9B4948',
     shadowOpacity: 0.14,
   },
   planAccentBar: {
@@ -676,14 +676,14 @@ const styles = StyleSheet.create({
     paddingHorizontal: 9,
     paddingVertical: 3,
     borderRadius: 999,
-    backgroundColor: 'rgba(16, 42, 67, 0.1)',
+    backgroundColor: 'rgba(155, 73, 72, 0.1)',
     borderWidth: 1,
-    borderColor: 'rgba(16, 42, 67, 0.22)',
+    borderColor: 'rgba(155, 73, 72, 0.22)',
   },
   planCurrentChipText: {
     fontSize: 11.5,
     fontWeight: '700',
-    color: '#102A43',
+    color: '#9B4948',
   },
   planHeaderBlock: {
     gap: 2,
@@ -708,7 +708,7 @@ const styles = StyleSheet.create({
   planPrice: {
     fontSize: 28,
     fontWeight: '800',
-    color: '#102A43',
+    color: '#9B4948',
   },
   planCycle: {
     fontSize: 13.5,
@@ -766,8 +766,8 @@ const styles = StyleSheet.create({
     borderWidth: 1,
   },
   specBadgeAllowed: {
-    backgroundColor: '#EEF3F8',
-    borderColor: '#D8E2EC',
+    backgroundColor: '#F8EEEE',
+    borderColor: '#EAD5D5',
   },
   specBadgeRestricted: {
     backgroundColor: '#FFF7ED',
@@ -777,7 +777,7 @@ const styles = StyleSheet.create({
     fontSize: 11.5,
     fontWeight: '700',
   },
-  specBadgeTextAllowed: { color: '#0B1E30' },
+  specBadgeTextAllowed: { color: '#743332' },
   specBadgeTextRestricted: { color: '#C2410C' },
   compactPerksList: {
     gap: 7,
@@ -791,7 +791,7 @@ const styles = StyleSheet.create({
     width: 20,
     height: 20,
     borderRadius: 10,
-    backgroundColor: 'rgba(16, 42, 67, 0.1)',
+    backgroundColor: 'rgba(155, 73, 72, 0.1)',
     alignItems: 'center',
     justifyContent: 'center',
     marginTop: 1,
@@ -816,18 +816,18 @@ const styles = StyleSheet.create({
     paddingHorizontal: 14,
     borderRadius: 10,
     borderWidth: 1,
-    borderColor: '#D8E2EC',
+    borderColor: '#EAD5D5',
     backgroundColor: '#F7F5EF',
   },
   viewDetailsText: {
-    color: '#102A43',
+    color: '#9B4948',
     fontSize: 13,
     fontWeight: '700',
   },
   ctaWrapper: {
     borderRadius: 12,
     overflow: 'hidden',
-    shadowColor: '#102A43',
+    shadowColor: '#9B4948',
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.24,
     shadowRadius: 8,
@@ -877,7 +877,7 @@ const styles = StyleSheet.create({
     width: 88,
     height: 88,
     borderRadius: 44,
-    backgroundColor: 'rgba(16, 42, 67, 0.1)',
+    backgroundColor: 'rgba(155, 73, 72, 0.1)',
     alignItems: 'center',
     justifyContent: 'center',
     marginBottom: 20,
@@ -899,7 +899,7 @@ const styles = StyleSheet.create({
   emptyAddBtnWrap: {
     borderRadius: 12,
     overflow: 'hidden',
-    shadowColor: '#102A43',
+    shadowColor: '#9B4948',
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.25,
     shadowRadius: 8,
@@ -920,7 +920,7 @@ const styles = StyleSheet.create({
   },
   activeBannerCard: {
     borderWidth: 1,
-    borderColor: '#D8E2EC',
+    borderColor: '#EAD5D5',
     borderRadius: 16,
     padding: 14,
     marginBottom: 16,
@@ -935,7 +935,7 @@ const styles = StyleSheet.create({
     width: 38,
     height: 38,
     borderRadius: 10,
-    backgroundColor: '#102A43',
+    backgroundColor: '#9B4948',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -954,7 +954,7 @@ const styles = StyleSheet.create({
     color: '#0F172A',
   },
   statusBannerMeta: {
-    color: '#0B1E30',
+    color: '#743332',
     fontWeight: '700',
   },
   statusBannerSub: {
@@ -971,7 +971,7 @@ const styles = StyleSheet.create({
   statusBannerQueuedText: {
     flex: 1,
     fontSize: 12.5,
-    color: '#0B1E30',
+    color: '#743332',
     fontWeight: '600',
     lineHeight: 18,
   },
@@ -986,7 +986,7 @@ const styles = StyleSheet.create({
     gap: 10,
     paddingTop: 10,
     borderTopWidth: 1,
-    borderTopColor: '#EEF3F8',
+    borderTopColor: '#F8EEEE',
   },
   statusBannerCodeChip: {
     flexDirection: 'row',
@@ -994,7 +994,7 @@ const styles = StyleSheet.create({
     gap: 5,
     backgroundColor: '#FFFFFF',
     borderWidth: 1,
-    borderColor: '#EEF3F8',
+    borderColor: '#F8EEEE',
     borderRadius: 8,
     paddingHorizontal: 9,
     paddingVertical: 5,
@@ -1002,7 +1002,7 @@ const styles = StyleSheet.create({
   statusBannerCodeText: {
     fontSize: 12,
     fontWeight: '800',
-    color: '#102A43',
+    color: '#9B4948',
   },
   viewPassBtn: {
     flexDirection: 'row',
@@ -1010,7 +1010,7 @@ const styles = StyleSheet.create({
     gap: 5,
     backgroundColor: '#FFFFFF',
     borderWidth: 1,
-    borderColor: '#D8E2EC',
+    borderColor: '#EAD5D5',
     borderRadius: 10,
     paddingHorizontal: 13,
     paddingVertical: 7,
@@ -1018,19 +1018,19 @@ const styles = StyleSheet.create({
   viewPassBtnText: {
     fontSize: 12.5,
     fontWeight: '700',
-    color: '#0B1E30',
+    color: '#743332',
   },
   planCardQueued: {
-    borderColor: '#0B1E30',
+    borderColor: '#743332',
   },
   planQueuedChip: {
-    backgroundColor: '#D8E2EC',
+    backgroundColor: '#EAD5D5',
     paddingHorizontal: 9,
     paddingVertical: 4,
     borderRadius: 999,
   },
   planQueuedChipText: {
-    color: '#0B1E30',
+    color: '#743332',
     fontSize: 11,
     fontWeight: '700',
   },

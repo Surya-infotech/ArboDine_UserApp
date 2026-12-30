@@ -626,7 +626,7 @@ const styles = StyleSheet.create({
     marginRight: theme.spacing.sm,
   },
   comboBadge: {
-    backgroundColor: '#EEF3F8',
+    backgroundColor: '#F8EEEE',
     borderWidth: 1,
     borderColor: '#DFC48C',
     paddingHorizontal: 6,
@@ -639,7 +639,7 @@ const styles = StyleSheet.create({
   comboBadgeText: {
     fontSize: 10,
     fontWeight: '800',
-    color: '#0B1E30',
+    color: '#743332',
     letterSpacing: 0.5,
   },
   unlimitedBadge: {
@@ -674,7 +674,7 @@ const styles = StyleSheet.create({
   bundleItemsHeading: {
     fontSize: 12,
     fontWeight: '700',
-    color: '#0B1E30',
+    color: '#743332',
     marginBottom: 3,
   },
   unlimitedBundleItemsPreview: {
@@ -721,7 +721,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#fff',
   },
   vegBadge: {
-    borderColor: '#102A43',
+    borderColor: '#9B4948',
   },
   nonVegBadge: {
     borderColor: '#C62828',
@@ -732,7 +732,7 @@ const styles = StyleSheet.create({
     borderRadius: 4,
   },
   vegDot: {
-    backgroundColor: '#102A43',
+    backgroundColor: '#9B4948',
   },
   nonVegDot: {
     backgroundColor: '#C62828',
@@ -965,7 +965,7 @@ const styles = StyleSheet.create({
     fontFamily: 'monospace',
     fontSize: 12.5,
     fontWeight: '700',
-    color: '#0B1E30',
+    color: '#743332',
   },
   giftCardPaidText: {
     fontSize: theme.fontSizes.base,
@@ -980,12 +980,12 @@ const styles = StyleSheet.create({
   },
   giftCardMetaLabel: {
     fontSize: 12.5,
-    color: '#0B1E30',
+    color: '#743332',
     fontWeight: '500',
   },
   giftCardMetaValue: {
     fontSize: 12.5,
-    color: '#0B1E30',
+    color: '#743332',
     fontWeight: '700',
   },
   unlimitedBadgeIcon: {

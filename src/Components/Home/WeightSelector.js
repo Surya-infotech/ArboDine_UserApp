@@ -149,8 +149,8 @@ const styles = StyleSheet.create({
     borderColor: '#CBD5E1',
   },
   presetChipActive: {
-    backgroundColor: '#102A43',
-    borderColor: '#102A43',
+    backgroundColor: '#9B4948',
+    borderColor: '#9B4948',
   },
   presetChipText: {
     fontSize: 12,

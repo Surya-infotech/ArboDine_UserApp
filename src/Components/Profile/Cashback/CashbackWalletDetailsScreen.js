@@ -25,13 +25,13 @@ import { showToast } from '../../Custom/Toast';
 const getLedgerTypeTone = (type, isCredit) => {
     const key = String(type || '').toLowerCase().trim();
     if (key === 'cashback_earn' || key === 'refund_credit' || key === 'order_refund' || key === 'deposit_refund') {
-        return { bg: '#EEF3F8', border: '#DFC48C', text: '#0B1E30' };
+        return { bg: '#F8EEEE', border: '#DFC48C', text: '#743332' };
     }
     if (key === 'redeem') return { bg: '#FEF3C7', border: '#FCD34D', text: '#B45309' };
     if (key === 'release') return { bg: '#DBEAFE', border: '#93C5FD', text: '#1D4ED8' };
     if (key === 'clawback' || key === 'expire') return { bg: '#FEE2E2', border: '#FECACA', text: '#B91C1C' };
     return isCredit
-        ? { bg: '#EEF3F8', border: '#DFC48C', text: '#0B1E30' }
+        ? { bg: '#F8EEEE', border: '#DFC48C', text: '#743332' }
         : { bg: '#FEE2E2', border: '#FECACA', text: '#B91C1C' };
 };
 
@@ -128,7 +128,7 @@ const CashbackWalletDetailsScreen = () => {
                 )}
             >
                 <LinearGradient
-                    colors={['#0B1E30', '#102A43']}
+                    colors={['#743332', '#9B4948']}
                     start={{ x: 0, y: 0 }}
                     end={{ x: 1, y: 1 }}
                     style={styles.heroCard}
@@ -208,7 +208,7 @@ const CashbackWalletDetailsScreen = () => {
                                 style={styles.ledgerItem}
                             >
                                 <LinearGradient
-                                    colors={['#0EA5E9', '#102A43']}
+                                    colors={['#0EA5E9', '#9B4948']}
                                     start={{ x: 0, y: 0 }}
                                     end={{ x: 1, y: 0 }}
                                     style={styles.cardTopAccent}
@@ -287,7 +287,7 @@ const styles = StyleSheet.create({
         borderRadius: theme.borderRadius.xl,
         padding: 18,
         elevation: 4,
-        shadowColor: '#0B1E30',
+        shadowColor: '#743332',
         shadowOffset: { width: 0, height: 4 },
         shadowOpacity: 0.25,
         shadowRadius: 8,
@@ -428,7 +428,7 @@ const styles = StyleSheet.create({
         fontWeight: theme.fontWeights.extrabold,
     },
     ledgerAmountCredit: {
-        color: '#0B1E30',
+        color: '#743332',
     },
     ledgerAmountDebit: {
         color: '#DC2626',

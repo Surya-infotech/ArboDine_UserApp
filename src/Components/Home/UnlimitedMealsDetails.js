@@ -426,10 +426,10 @@ const styles = StyleSheet.create({
         width: 44,
         height: 44,
         borderRadius: 12,
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
         justifyContent: 'center',
         alignItems: 'center',
-        shadowColor: '#102A43',
+        shadowColor: '#9B4948',
         shadowOffset: { width: 0, height: 2 },
         shadowOpacity: 0.3,
         shadowRadius: 4,
@@ -523,7 +523,7 @@ const styles = StyleSheet.create({
         elevation: 5,
     },
     badgeSuccess: {
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
     },
     badgeWarning: {
         backgroundColor: '#d97706',

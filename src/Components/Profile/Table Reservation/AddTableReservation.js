@@ -1070,7 +1070,7 @@ const AddTableReservation = () => {
                             <MaterialIcons name="close" size={20} color="#0F172A" />
                         </TouchableOpacity>
                         <View style={styles.webViewTitleWrap}>
-                            <MaterialIcons name="lock" size={16} color="#102A43" />
+                            <MaterialIcons name="lock" size={16} color="#9B4948" />
                             <Text style={styles.webViewTitle} numberOfLines={1}>{getTranslation('completedepositpayment')}</Text>
                         </View>
                         <View style={styles.webViewHeaderSpacer} />
@@ -1480,7 +1480,7 @@ const styles = StyleSheet.create({
     depositTitleWaived: {
         fontSize: theme.fontSizes.base,
         fontWeight: theme.fontWeights.bold,
-        color: '#0B1E30',
+        color: '#743332',
     },
     depositAmt: {
         fontSize: theme.fontSizes.lg,

@@ -533,7 +533,7 @@ const OrderDetail = () => {
                     {order.paymentmethod ? (
                         <View style={styles.infoRow}>
                             <LinearGradient colors={["#102A4320", "#102A4310"]} style={styles.infoIconContainer}>
-                                <MaterialIcons name="payments" size={20} color="#102A43" />
+                                <MaterialIcons name="payments" size={20} color="#9B4948" />
                             </LinearGradient>
                             <View style={styles.paymentMethodDetailsWrap}>
                                 <View style={styles.paymentMethodTopRow}>

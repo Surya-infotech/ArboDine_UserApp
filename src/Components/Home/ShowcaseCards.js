@@ -10,7 +10,7 @@ const TAG_STYLES = {
   'pill-emerald': {
     bg: '#F7F5EF',
     border: '#DFC48C',
-    text: '#102A43',
+    text: '#9B4948',
   },
   'pill-amber': {
     bg: '#FEF3C7',
@@ -243,7 +243,7 @@ export const ShowcaseNavCard = ({ name, imageUrl, onPress, style }) => (
         {name}
       </Text>
       <View style={styles.navCardArrowPill}>
-        <MaterialIcons name="chevron-right" size={18} color="#102A43" />
+        <MaterialIcons name="chevron-right" size={18} color="#9B4948" />
       </View>
     </View>
   </TouchableOpacity>
@@ -352,7 +352,7 @@ const styles = StyleSheet.create({
     borderRadius: 14,
     backgroundColor: '#F7F5EF',
     borderWidth: 1,
-    borderColor: '#EEF3F8',
+    borderColor: '#F8EEEE',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -456,7 +456,7 @@ const styles = StyleSheet.create({
     elevation: 5,
   },
   vegBadge: {
-    borderColor: '#102A43',
+    borderColor: '#9B4948',
   },
   nonVegBadge: {
     borderColor: '#C62828',
@@ -467,7 +467,7 @@ const styles = StyleSheet.create({
     borderRadius: 5,
   },
   vegDot: {
-    backgroundColor: '#102A43',
+    backgroundColor: '#9B4948',
   },
   nonVegDot: {
     backgroundColor: '#C62828',

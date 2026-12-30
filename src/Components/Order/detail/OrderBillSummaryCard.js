@@ -273,7 +273,7 @@ const OrderBillSummaryCard = ({ order, bill, getTranslation }) => {
                         <View style={[styles.paymentSummaryCard, hasRefund && styles.paymentSummaryCardHasRefund]}>
                             <View style={styles.paymentSummaryHeader}>
                                 <View style={styles.paymentSummaryIconWrap}>
-                                    <MaterialIcons name="payments" size={16} color="#102A43" />
+                                    <MaterialIcons name="payments" size={16} color="#9B4948" />
                                 </View>
                                 <Text style={styles.paymentSummaryTitle}>{getTranslation("paymentsummary")}</Text>
                             </View>
@@ -282,7 +282,7 @@ const OrderBillSummaryCard = ({ order, bill, getTranslation }) => {
                                 {gcPaid > 0 && (
                                     <View style={styles.paymentSummaryRow}>
                                         <View style={styles.paymentSummaryLabelRow}>
-                                            <MaterialIcons name="card-giftcard" size={15} color="#102A43" />
+                                            <MaterialIcons name="card-giftcard" size={15} color="#9B4948" />
                                             <Text style={styles.paymentSummaryLabel}>{getTranslation("giftcardpaid")}</Text>
                                         </View>
                                         <Text style={styles.paymentSummaryDeductionValue}>- {fmt(gcPaid)}</Text>
@@ -291,7 +291,7 @@ const OrderBillSummaryCard = ({ order, bill, getTranslation }) => {
                                 {walPaid > 0 && (
                                     <View style={styles.paymentSummaryRow}>
                                         <View style={styles.paymentSummaryLabelRow}>
-                                            <MaterialIcons name="account-balance-wallet" size={15} color="#102A43" />
+                                            <MaterialIcons name="account-balance-wallet" size={15} color="#9B4948" />
                                             <Text style={styles.paymentSummaryLabel}>{getTranslation("walletpaid")}</Text>
                                         </View>
                                         <Text style={styles.paymentSummaryDeductionValue}>- {fmt(walPaid)}</Text>
@@ -309,7 +309,7 @@ const OrderBillSummaryCard = ({ order, bill, getTranslation }) => {
                                 {cbEarned > 0 && (
                                     <View style={[styles.paymentSummaryRow, (hasTenderRows || hasRemainingSplit) && styles.paymentSummaryRowDividerTop]}>
                                         <View style={styles.paymentSummaryLabelRow}>
-                                            <MaterialIcons name="account-balance-wallet" size={15} color="#0B1E30" />
+                                            <MaterialIcons name="account-balance-wallet" size={15} color="#743332" />
                                             <Text style={styles.paymentSummaryCashbackText}>{getTranslation("cashbackearned")}</Text>
                                         </View>
                                         <Text style={styles.paymentSummaryCashbackText}>
@@ -358,7 +358,7 @@ const OrderBillSummaryCard = ({ order, bill, getTranslation }) => {
                     </View>
                     <View style={styles.sectionContainer}>
                         <LinearGradient
-                            colors={["#F59E0B", "#102A43"]}
+                            colors={["#F59E0B", "#9B4948"]}
                             start={{ x: 0, y: 0 }}
                             end={{ x: 1, y: 0 }}
                             style={styles.cardTopAccent}
@@ -385,7 +385,7 @@ const OrderBillSummaryCard = ({ order, bill, getTranslation }) => {
                                         </Text>
                                     </View>
                                     <View style={styles.loyaltyEarnedBadge}>
-                                        <MaterialIcons name="trending-up" size={14} color="#0B1E30" />
+                                        <MaterialIcons name="trending-up" size={14} color="#743332" />
                                         <Text style={styles.loyaltyEarnedBadgeText}>
                                             +{loyaltyPointsEarned} {getTranslation("loyaltypointsabbr")}
                                         </Text>

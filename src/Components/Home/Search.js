@@ -212,7 +212,7 @@ const SearchScreen = ({ route, navigation }) => {
             <View style={styles.searchContainer}>
                 <View style={styles.searchInputContainer}>
                     <View style={styles.searchIconWrapper}>
-                        <Icon name="search" size={22} color="#102A43" />
+                        <Icon name="search" size={22} color="#9B4948" />
                     </View>
                     <TextInput
                         style={styles.searchInput}
@@ -288,10 +288,10 @@ const styles = StyleSheet.create({
         backgroundColor: '#fff',
         borderRadius: 16,
         borderWidth: 2,
-        borderColor: '#102A43',
+        borderColor: '#9B4948',
         paddingHorizontal: 6,
         paddingVertical: 6,
-        shadowColor: '#102A43',
+        shadowColor: '#9B4948',
         shadowOffset: {
             width: 0,
             height: 4,
@@ -321,11 +321,11 @@ const styles = StyleSheet.create({
         width: 36,
         height: 36,
         borderRadius: 12,
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
         justifyContent: 'center',
         alignItems: 'center',
         marginLeft: 6,
-        shadowColor: '#102A43',
+        shadowColor: '#9B4948',
         shadowOffset: {
             width: 0,
             height: 3,
@@ -452,7 +452,7 @@ const styles = StyleSheet.create({
     priceText: {
         fontSize: 14,
         fontWeight: '700',
-        color: '#0B1E30',
+        color: '#743332',
         marginTop: 4,
     },
     arrowContainer: {

@@ -389,7 +389,7 @@ const BuyGiftCardScreen = ({ navigation, route }) => {
                             <MaterialIcons name="close" size={20} color="#0F172A" />
                         </TouchableOpacity>
                         <View style={styles.webViewTitleWrap}>
-                            <MaterialIcons name="lock" size={16} color="#102A43" />
+                            <MaterialIcons name="lock" size={16} color="#9B4948" />
                             <Text style={styles.webViewTitle} numberOfLines={1}>
                                 {getTranslation('giftcards')}
                             </Text>

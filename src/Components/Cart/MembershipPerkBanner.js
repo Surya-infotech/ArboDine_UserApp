@@ -117,7 +117,7 @@ const MembershipPerkBanner = ({
               {orderDiscApplied > 0 && (
                 <View style={styles.breakdownRow}>
                   <View style={styles.breakdownLabelRow}>
-                    <MaterialIcons name="local-offer" size={14} color="#102A43" />
+                    <MaterialIcons name="local-offer" size={14} color="#9B4948" />
                     <Text style={styles.breakdownLabel}>{planDiscountRowLabel}</Text>
                   </View>
                   <Text style={styles.breakdownAmt}>-{formatPrice(orderDiscApplied)}</Text>
@@ -127,7 +127,7 @@ const MembershipPerkBanner = ({
               {redeemed.map((r, idx) => (
                 <View key={`red_${r.itemid}_${r.periodKey || idx}`} style={styles.breakdownRow}>
                   <View style={styles.breakdownLabelRow}>
-                    <MaterialIcons name="check-circle-outline" size={14} color="#102A43" />
+                    <MaterialIcons name="check-circle-outline" size={14} color="#9B4948" />
                     <Text style={styles.breakdownLabel}>
                       {getTranslation('free')} {r.itemname || `${getTranslation('item')} #${r.itemid}`} ×{r.qty}
                     </Text>
@@ -140,7 +140,7 @@ const MembershipPerkBanner = ({
 
           {showUnlockHint && (
             <View style={styles.unlockHintBox}>
-              <MaterialIcons name="info-outline" size={15} color="#0B1E30" />
+              <MaterialIcons name="info-outline" size={15} color="#743332" />
               <Text style={styles.unlockHintText}>
                 {getTranslation('addmoretounlockdiscount', {
                   amount: formatPrice(shortfall),
@@ -185,7 +185,7 @@ const MembershipPerkBanner = ({
     return (
       <TouchableOpacity activeOpacity={0.85} style={styles.upsellCard} onPress={onPressJoin}>
         <View style={styles.upsellLeft}>
-          <MaterialIcons name="auto-awesome" size={18} color="#102A43" />
+          <MaterialIcons name="auto-awesome" size={18} color="#9B4948" />
           <Text style={styles.upsellText}>
             {getTranslation('joinplansaveorder', {
               plan: up.planname,
@@ -255,11 +255,11 @@ const styles = StyleSheet.create({
   planTitle: {
     fontSize: theme.fontSizes.base,
     fontWeight: theme.fontWeights.extrabold,
-    color: '#0B1E30',
+    color: '#743332',
     flexShrink: 1,
   },
   badgePill: {
-    backgroundColor: '#102A43',
+    backgroundColor: '#9B4948',
     paddingHorizontal: 7,
     paddingVertical: 2,
     borderRadius: theme.borderRadius.sm,
@@ -270,21 +270,21 @@ const styles = StyleSheet.create({
     fontWeight: theme.fontWeights.bold,
   },
   codePill: {
-    backgroundColor: '#EEF3F8',
+    backgroundColor: '#F8EEEE',
     borderWidth: 1,
-    borderColor: '#D8E2EC',
+    borderColor: '#EAD5D5',
     paddingHorizontal: 7,
     paddingVertical: 1.5,
     borderRadius: theme.borderRadius.sm,
   },
   codeText: {
-    color: '#0B1E30',
+    color: '#743332',
     fontSize: 11,
     fontWeight: theme.fontWeights.bold,
   },
   savedText: {
     fontSize: 12.5,
-    color: '#0B1E30',
+    color: '#743332',
     fontWeight: theme.fontWeights.semibold,
   },
   removeBtn: {
@@ -300,7 +300,7 @@ const styles = StyleSheet.create({
   breakdownCard: {
     backgroundColor: '#FFFFFF',
     borderWidth: 1,
-    borderColor: '#EEF3F8',
+    borderColor: '#F8EEEE',
     borderRadius: theme.borderRadius.md,
     paddingHorizontal: 10,
     paddingVertical: 8,
@@ -326,16 +326,16 @@ const styles = StyleSheet.create({
   },
   breakdownAmt: {
     fontSize: theme.fontSizes.xs,
-    color: '#102A43',
+    color: '#9B4948',
     fontWeight: theme.fontWeights.extrabold,
   },
   unlockHintBox: {
     flexDirection: 'row',
     alignItems: 'flex-start',
     gap: 6,
-    backgroundColor: '#EEF3F8',
+    backgroundColor: '#F8EEEE',
     borderWidth: 1,
-    borderColor: '#D8E2EC',
+    borderColor: '#EAD5D5',
     borderRadius: theme.borderRadius.md,
     paddingHorizontal: 10,
     paddingVertical: 7,
@@ -343,7 +343,7 @@ const styles = StyleSheet.create({
   unlockHintText: {
     flex: 1,
     fontSize: theme.fontSizes.xs,
-    color: '#0B1E30',
+    color: '#743332',
     fontWeight: theme.fontWeights.semibold,
     lineHeight: 16,
   },
@@ -385,7 +385,7 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   reapplyBtn: {
-    backgroundColor: '#102A43',
+    backgroundColor: '#9B4948',
     paddingHorizontal: 11,
     paddingVertical: 6,
     borderRadius: 8,
@@ -417,12 +417,12 @@ const styles = StyleSheet.create({
   upsellText: {
     fontSize: 12.5,
     fontWeight: '600',
-    color: '#0B1E30',
+    color: '#743332',
     flex: 1,
     lineHeight: 17,
   },
   joinPill: {
-    backgroundColor: '#102A43',
+    backgroundColor: '#9B4948',
     paddingHorizontal: 12,
     paddingVertical: 6,
     borderRadius: 8,

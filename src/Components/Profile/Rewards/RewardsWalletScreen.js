@@ -117,7 +117,7 @@ const RewardsWalletScreen = () => {
                     }
                 >
                     <LinearGradient
-                        colors={['#071522', '#102A43', '#102A43']}
+                        colors={['#071522', '#9B4948', '#9B4948']}
                         locations={[0, 0.65, 1]}
                         start={{ x: 0, y: 0 }}
                         end={{ x: 1, y: 1 }}
@@ -228,7 +228,7 @@ const RewardsWalletScreen = () => {
                                                 colors={['#102A4320', '#102A4310']}
                                                 style={styles.statIconGradient}
                                             >
-                                                <MaterialIcons name="trending-up" size={18} color="#102A43" />
+                                                <MaterialIcons name="trending-up" size={18} color="#9B4948" />
                                             </LinearGradient>
                                             <View style={styles.statTextCol}>
                                                 <Text style={styles.statLabel} numberOfLines={1}>
@@ -284,7 +284,7 @@ const styles = StyleSheet.create({
         borderRadius: theme.borderRadius.xl,
         padding: theme.spacing.lg,
         marginBottom: theme.spacing.lg,
-        shadowColor: '#102A43',
+        shadowColor: '#9B4948',
         shadowOffset: { width: 0, height: 6 },
         shadowOpacity: 0.2,
         shadowRadius: 10,

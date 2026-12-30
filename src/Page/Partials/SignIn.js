@@ -586,8 +586,8 @@ const SignIn = () => {
                             >
                                 <LinearGradient
                                     colors={actionDisabled
-                                        ? ['#D8E2EC', '#D8E2EC']
-                                        : [theme.colors.gradientPrimaryStart || '#102A43', theme.colors.gradientPrimaryEnd || '#0B1E30']
+                                        ? ['#EAD5D5', '#EAD5D5']
+                                        : [theme.colors.gradientPrimaryStart || '#9B4948', theme.colors.gradientPrimaryEnd || '#743332']
                                     }
                                     start={{ x: 0, y: 0 }}
                                     end={{ x: 1, y: 1 }}
@@ -642,7 +642,7 @@ const styles = StyleSheet.create({
         paddingVertical: 6,
         borderRadius: 20,
         borderWidth: 1,
-        borderColor: '#EEF3F8',
+        borderColor: '#F8EEEE',
         shadowColor: '#000',
         shadowOffset: { width: 0, height: 1 },
         shadowOpacity: 0.05,
@@ -690,7 +690,7 @@ const styles = StyleSheet.create({
     title: {
         fontSize: 26,
         fontWeight: theme.fontWeights.bold,
-        color: '#0B1E30',
+        color: '#743332',
         textAlign: 'center',
         marginBottom: 6,
         fontFamily: theme.fontFamily.default,
@@ -709,8 +709,8 @@ const styles = StyleSheet.create({
         borderRadius: 22,
         padding: 20,
         borderWidth: 1,
-        borderColor: '#EEF3F8',
-        shadowColor: '#0B1E30',
+        borderColor: '#F8EEEE',
+        shadowColor: '#743332',
         shadowOffset: { width: 0, height: 6 },
         shadowOpacity: 0.06,
         shadowRadius: 16,
@@ -722,7 +722,7 @@ const styles = StyleSheet.create({
         backgroundColor: '#F7F5EF',
         borderRadius: 12,
         borderWidth: 1,
-        borderColor: '#EEF3F8',
+        borderColor: '#F8EEEE',
         borderLeftWidth: 4,
         borderLeftColor: theme.colors.primaryDark,
         paddingVertical: 10,
@@ -749,7 +749,7 @@ const styles = StyleSheet.create({
         paddingVertical: 10,
         marginBottom: 16,
         borderWidth: 1,
-        borderColor: '#EEF3F8',
+        borderColor: '#F8EEEE',
     },
     phoneSummaryLeft: {
         flexDirection: 'row',
@@ -761,7 +761,7 @@ const styles = StyleSheet.create({
         width: 32,
         height: 32,
         borderRadius: 16,
-        backgroundColor: '#EEF3F8',
+        backgroundColor: '#F8EEEE',
         justifyContent: 'center',
         alignItems: 'center',
         marginRight: 10,
@@ -791,7 +791,7 @@ const styles = StyleSheet.create({
         paddingVertical: 6,
         borderRadius: 8,
         borderWidth: 1,
-        borderColor: '#D8E2EC',
+        borderColor: '#EAD5D5',
     },
     editPhoneText: {
         fontSize: 12,
@@ -820,7 +820,7 @@ const styles = StyleSheet.create({
     },
     phoneInputWrapper: {
         borderWidth: 1.5,
-        borderColor: '#D8E2EC',
+        borderColor: '#EAD5D5',
         borderRadius: 14,
         backgroundColor: '#F7F5EF',
         overflow: 'hidden',
@@ -849,7 +849,7 @@ const styles = StyleSheet.create({
         paddingHorizontal: 0,
         height: 52,
         borderLeftWidth: 1,
-        borderLeftColor: '#EEF3F8',
+        borderLeftColor: '#F8EEEE',
     },
     countryPickerButton: {
         width: 60,
@@ -884,7 +884,7 @@ const styles = StyleSheet.create({
         height: 54,
         borderRadius: 12,
         borderWidth: 1.5,
-        borderColor: '#D8E2EC',
+        borderColor: '#EAD5D5',
         backgroundColor: '#F7F5EF',
         justifyContent: 'center',
         alignItems: 'center',

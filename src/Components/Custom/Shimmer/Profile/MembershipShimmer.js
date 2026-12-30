@@ -134,7 +134,7 @@ const styles = StyleSheet.create({
     },
     cardTopAccent: {
         height: 4,
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
         opacity: 0.3,
     },
     cardContent: {

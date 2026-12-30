@@ -829,7 +829,7 @@ const HomeScreen = () => {
                 <MaterialIcons
                   name="keyboard-arrow-down"
                   size={20}
-                  color={theme.colors.primaryDark || "#102A43"}
+                  color={theme.colors.primaryDark || "#9B4948"}
                 />
               </View>
             </View>
@@ -1121,7 +1121,7 @@ const HomeScreen = () => {
                   }
                   style={[
                     styles.membershipBanner,
-                    { backgroundColor: activeHomeMembership?.planSnapshot?.badgeColor || '#0B1E30' },
+                    { backgroundColor: activeHomeMembership?.planSnapshot?.badgeColor || '#743332' },
                   ]}
                 >
                   <View style={styles.membershipBannerLeft}>

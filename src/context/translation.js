@@ -18,6 +18,8 @@ import fa from '../Translations/Farsi';
 import et from '../Translations/Estonian';
 import tr from '../Translations/Turkish';
 import ro from '../Translations/Romanian';
+import af from '../Translations/Afrikaans';
+import zu from '../Translations/Zulu';
 
 const translations = {
     en,
@@ -38,6 +40,8 @@ const translations = {
     et,
     tr,
     ro,
+    af,
+    zu,
 };
 
 const applyParams = (text, params = {}) => {
